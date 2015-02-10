@@ -7,7 +7,7 @@ Link to Team Repository
 | 2. | __[TeamGG][]__ |
 | 3. | __[Team maxininontnachy-gugimiro][]__ |
 | 4. | __[TeamMaleeMeeLookMeowMeow][]__ |
-| 5. | __[Team Saint+4][]__ |
+| 5. | __[Team Saint4][]__ |
 | 6. | __[Team 2Big2Slim][]__ |
 | 7. | __[Team TheFrank][]__ |
 | 8. | __[Team JDED][]__ |
@@ -17,6 +17,7 @@ Link to Team Repository
 [TeamGG]:                            https://github.com/SSD2015/TeamGG
 [Team maxininontnachy-gugimiro]:     https://github.com/SSD2015/maxininontnachy-gugimiro
 [TeamMaleeMeeLookMeowMeow]:          https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow
+[Team Saint4]:                       https://github.com/SSD2015/Team-Saint4
 [Team 2Big2Slim]:                    https://github.com/SSD2015/Team2Big2Slim
 [Team TheFrank]:                     https://github.com/SSD2015/TeamTheFank
 [Team JDED]:                         https://github.com/SSD2015/TeamJDED
