@@ -17,7 +17,7 @@ Link to Team Repository
 [TeamGG]:                            https://github.com/SSD2015/TeamGG
 [Team maxininontnachy-gugimiro]:     https://github.com/SSD2015/maxininontnachy-gugimiro
 [TeamMaleeMeeLookMeowMeow]:          https://github.com/SSD2015/TeamMaleeMeeLookMeowMeow
-[Team Saint4]:                       https://github.com/SSD2015/Team-Saint4
+[Team Saint4]:                       https://github.com/SSD2015/TeamSaint4
 [Team 2Big2Slim]:                    https://github.com/SSD2015/Team2Big2Slim
 [Team TheFrank]:                     https://github.com/SSD2015/TeamTheFank
 [Team JDED]:                         https://github.com/SSD2015/TeamJDED
