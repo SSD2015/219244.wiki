@@ -3,15 +3,15 @@ Link to Team Repository
 
 | # | Team |
 | ---:| ---- |
-| 1. | __[TeamManat][]__ |
-| 2. | __[TeamGG][]__ |
+| 1. | __[Team 2Big2Slim][]__ |
+| 2. | __[Team JDED][]__ |
 | 3. | __[Team maxininontnachy-gugimiro][]__ |
-| 4. | __[TeamMaleeMeeLookMeowMeow][]__ |
+| 4. | __[Team Meepo][]__ |
 | 5. | __[Team Saint4][]__ |
-| 6. | __[Team 2Big2Slim][]__ |
-| 7. | __[Team TheFrank][]__ |
-| 8. | __[Team JDED][]__ |
-| 9. | __[Team Meepo][]__ |
+| 6. | __[Team TheFrank][]__ |
+| 7. | __[TeamGG][]__ |
+| 8. | __[TeamMaleeMeeLookMeowMeow][]__ |
+| 9. | __[TeamManat][]__ |
 
 [TeamManat]:                         https://github.com/SSD2015/TeamManat
 [TeamGG]:                            https://github.com/SSD2015/TeamGG
