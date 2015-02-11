@@ -4,7 +4,7 @@
 * Vision does not follow the template.
 * Vision is incomplete: lacks background, list of stakeholders, opportunity, and vision of solution.
 * "How will it be used?" (don't use Q&A style) should be Major Features.
-* Poor layout. Don't use Q&A style, e.g. "What is it ?" (and don't put space before "?").  Use proper section headings.
+* Poor layout. Don't use ad hoc Q&A style headings, e.g. "What is it ?" (and don't put space before "?").  Use section headings as in template, or something equivalent.
 * No link to Mock-up in Vision.
 * Vision is
 * Mock-up is OK, but does not show submittal steps.  There should be feedback and confirmation during submittal.
@@ -35,7 +35,13 @@
 * Same "Google Forms" error as Maepo's vision. ExceedCamp did __not__ use Google Forms.
 * Mock-up is poor.  I wouldn't know how to vote if presented with those screens.
 
-
+## TheFrank
+* Vision doesn't follow template.
+* Vision is incomplete.
+* Don't use ad hoc Q&A style headings. Use heading as in template or equivalent.
+* English errors (several). Space after comma, never a space before comma.
+* Wording of features is too vague: "users can rate and vote the application". What application? What's the difference between "rate" and "vote"?
+* "Every thing can be change by admin". Really? EVERYTHING? (Not: "Every thing")
 
 ## TeamGG
 * Please list team members on first page (README.md).
