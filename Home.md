@@ -1,4 +1,4 @@
-Link to Team Repository
+Link to Team Repositories
 =====
 
 | # | Team |
@@ -12,6 +12,9 @@ Link to Team Repository
 | 7. | __[TeamGG][]__ |
 | 8. | __[TeamMaleeMeeLookMeowMeow][]__ |
 | 9. | __[TeamManat][]__ |
+
+## Feedback on Assignments
+[Vision Feedback]
 
 [TeamManat]:                         https://github.com/SSD2015/TeamManat
 [TeamGG]:                            https://github.com/SSD2015/TeamGG
