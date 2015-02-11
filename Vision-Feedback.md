@@ -27,4 +27,10 @@
 * Wrong features: Web app can't work offline, "trackable data" and "server constraint" are vague, "not as reliable as Google Forms" is arbitrary speculation (how do you know?).
 * Mock-up using http://moqups.com is interesting, but mock-up lacks explanation and screens seem arbitrary. Some of them are not important to the application.  I doubt we will use mobile interface to create teams.
 
-##
+## Team Saint
+* Vision doesn't follow template.
+* Don't use Q&A style with ad hoc headings. Use standard headings.
+* Content is too terse and imprecise. What does "Who?" mean?
+* Vision states some minor or detailed requirements instead of broader requirements.
+* Same "Google Forms" error as Maepo's vision. ExceedCamp did __not__ use Google Forms.
+* Mock-up is poor.  I wouldn't know how to vote if presented with those screens.
