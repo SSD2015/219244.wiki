@@ -1,3 +1,5 @@
+# Feedback on Vision & Mock-up
+
 ## 2Big2Slim
 * Vision does not follow the template.
 * Vision is incomplete: lacks background, list of stakeholders, opportunity, and vision of solution.
@@ -18,3 +20,11 @@
 * Vision contains some detailed requirements (which are wrong) instead of describing major features and purpose.
 * Mockup is very incomplete.
 
+## Maepo
+* Vision doesn't follow the template.  Vision is very incomplete.
+* Don't use ad hoc Q&A style headings.
+* Has some background, description of need, and requirements. But parts are WRONG! ExceedCamp never used Google Forms (which is stated multiple times in Vision), QR code was not Aj. Panpiti's requirement.
+* Wrong features: Web app can't work offline, "trackable data" and "server constraint" are vague, "not as reliable as Google Forms" is arbitrary speculation (how do you know?).
+* Mock-up using http://moqups.com is interesting, but mock-up lacks explanation and screens seem arbitrary. Some of them are not important to the application.  I doubt we will use mobile interface to create teams.
+
+##
