@@ -61,5 +61,8 @@
 * Vision of your solution should be expanded.
 * Mock-up looks nice, but it is incomplete.  Should illustrate the entire flow of how application is used.
 
+## Team Manat
 
-
+* Vision is incomplete and doesn't have the sections as in template.
+* Poor punctuation in Vision.
+* Mock-up does not show how application is used, and has lots of junk that are not required. For example, sign-in with Facebook or Github is not a requirement, and probably not desirable (how are you going to uniquely identify allowed voters?).
