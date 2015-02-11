@@ -34,3 +34,10 @@
 * Vision states some minor or detailed requirements instead of broader requirements.
 * Same "Google Forms" error as Maepo's vision. ExceedCamp did __not__ use Google Forms.
 * Mock-up is poor.  I wouldn't know how to vote if presented with those screens.
+
+
+
+## TeamGG
+* Please list team members on first page (README.md).
+* "Overall Description" section of SRS is not a substitution for Vision statement. The purpose of the Vision is to provide an overall picture of the context, the problem, the proposed solution, and business case (why is it worth doing).
+* __No mockup__.
