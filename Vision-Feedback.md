@@ -49,7 +49,17 @@
 * "Overall Description" section of SRS is not a substitution for Vision statement. The purpose of the Vision is to provide an overall picture of the context, the problem, the proposed solution, and business case (why is it worth doing).
 * __No mockup__.
 
-## Team TeamMaleeMeeLookMeowMeow
+## TeamMaleeMeeLookMeowMeow
+
 * Team name is too long.
+* Vision doesn't follow template.
+* Don't use ad hoc Q&A style section names, like "Who is Customer?"
+* "Who is customer?" wrong: students, instructors, visitors are NOT your customers. They are stakeholders affected by the problem.
+* Analysis of last year inaccurate.  People could vote from any web browser. I don't think "voting withoug visiting projects" is actually a problem.
+* English is OK but still some errors. Punctuation: "::" is not valid punctuaion, and no space before colon.
+* Has some non-requirements or minor requirements.  Vision should define "big picture" and major features.
+* Vision of your solution should be expanded.
+* Mock-up looks nice, but it is incomplete.  Should illustrate the entire flow of how application is used.
+
 
 
