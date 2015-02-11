@@ -14,7 +14,7 @@ Link to Team Repositories
 | 9. | __[TeamManat][]__ |
 
 ## Feedback on Assignments
-[Vision Feedback]
+[Vision Feedback](Vision Feedback)
 
 [TeamManat]:                         https://github.com/SSD2015/TeamManat
 [TeamGG]:                            https://github.com/SSD2015/TeamGG
