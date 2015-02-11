@@ -7,3 +7,7 @@
 * Vision is
 * Mock-up is OK, but does not show submittal steps.  There should be feedback and confirmation during submittal.
 
+## JDED
+* No link to Vision on project site.
+* No link to mock-up on project site.
+
