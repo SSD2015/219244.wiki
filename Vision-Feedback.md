@@ -1,5 +1,5 @@
 ## 2Big2Slim
-* Vision does not use the template.
+* Vision does not follow the template.
 * Vision is incomplete: lacks background, list of stakeholders, opportunity, and vision of solution.
 * "How will it be used?" (don't use Q&A style) should be Major Features.
 * Poor layout. Don't use Q&A style, e.g. "What is it ?" (and don't put space before "?").  Use proper section headings.
@@ -10,4 +10,11 @@
 ## JDED
 * No link to Vision on project site.
 * No link to mock-up on project site.
+
+## MAXININONTNACHY
+* Team name is too long.
+* Vision doesn't follow template: Background, Vision, Scope, Business Case.
+* Don't use Q&A style headings. Use descriptive names.
+* Vision contains some detailed requirements (which are wrong) instead of describing major features and purpose.
+* Mockup is very incomplete.
 
