@@ -6,7 +6,6 @@
 * "How will it be used?" (don't use Q&A style) should be Major Features.
 * Poor layout. Don't use ad hoc Q&A style headings, e.g. "What is it ?" (and don't put space before "?").  Use section headings as in template, or something equivalent.
 * No link to Mock-up in Vision.
-* Vision is
 * Mock-up is OK, but does not show submittal steps.  There should be feedback and confirmation during submittal.
 
 ## JDED
