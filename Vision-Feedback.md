@@ -49,4 +49,7 @@
 * "Overall Description" section of SRS is not a substitution for Vision statement. The purpose of the Vision is to provide an overall picture of the context, the problem, the proposed solution, and business case (why is it worth doing).
 * __No mockup__.
 
+## Team TeamMaleeMeeLookMeowMeow/
+* Team name is too long.
+
 
