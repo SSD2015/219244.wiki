@@ -42,8 +42,11 @@
 * English errors (several). Space after comma, never a space before comma.
 * Wording of features is too vague: "users can rate and vote the application". What application? What's the difference between "rate" and "vote"?
 * "Every thing can be change by admin". Really? EVERYTHING? (Not: "Every thing")
+* Mock-up is good but some steps missing. Lacks explanation of what is happening.
 
 ## TeamGG
 * Please list team members on first page (README.md).
 * "Overall Description" section of SRS is not a substitution for Vision statement. The purpose of the Vision is to provide an overall picture of the context, the problem, the proposed solution, and business case (why is it worth doing).
 * __No mockup__.
+
+
