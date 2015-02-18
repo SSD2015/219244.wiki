@@ -58,4 +58,4 @@ Update your risk assessment:
 | Perform Tasks	             |source code, document, diagrams |VC, wiki |assignee |
 | Code Freeze	             | Completed and tested code| VC           | Team    |
 | Demonstration              | Demo to stakeholders | Record feedback  | Technical Lead |
-| Iteration Review           | Iteration Report	    | project documents	| Team |
+| Iteration Review           | improvement in process, practices, knowledge	    | ? | Team |
