@@ -26,16 +26,13 @@ Your planning meeting will result in tasks for this iteration.
   * If task doesn't have to be done this iteration, then do nothing now.
   * If it must be done this iteration, add to Iteration Plan as "unplanned work" and record your progress online as you do it.
 
-## Milestones
+### Milestones
 * Enter milestone(s) into Github issues as Milestone.
 * For tasks that contribute to a Milestone, tag the task with the milestone.
 
-## Tracability
-* You should be able to trace work (tasks) back to a requirement.
-
-## Record Your Progress
+### Record Your Progress on Issues (Tasks)
 * When you take an issue (task) or are assigned to do it, _assign_ it to yourself on Github.
-* As you work on issue (task), record your progress by changing status of issue, e.g.: backlog, ready, in-process, review, done.
+* As you work on issue (task), change status of issue to show your progress, e.g.: backlog, ready, in-process, review, done.
 * Everyone should commit their own work to version control (Github).
 
 ## Weekly Review
@@ -46,21 +43,21 @@ Questions we will ask are:
 * What problems did you encounter? What lessons learned?
 * What will you do next week?
 
+## Review at End of Iteration
+At the end of the iteration you should review what you achieved. Did you complete the milestone? Are there any unfinished tasks or features? (move them to next iteration)
+
 Update your risk assessment: 
 * What risks have were reduced or eliminated last week? 
 * Do you identify any new risks? (record them) 
 * What is your top risk now?
 
-## Review at End of Iteration
-At the end of the iteration you should review what you achieved. Did you complete the milestone? Are there any unfinished tasks or features? (move them to next iteration)
 
-
-| Activity	| Results in...	 | Is Recorded On...	| By...  |
-|---------------|----------------|----------------------|--------|
-1. Iteration Planning Meeting	Goals for this iteration.
-List of features to implement and milestone.	Iteration plan	Project Mgr
-Tasks for this iteration	Issue tracker in PM site or project board	Team
-2. Perform Tasks	Artifacts: source code, document, diagram	Version Control, project docs	Assigned Person
-3. Code Freeze	Completed and tested code.	Version Control System	Team
-4. Demonstration	Demo to stakeholders	Record feedback	Technical Lead
-5. Iteration Review	Iteration Report	project documents	Team
+| Activity                   | Results in...  | Is Recorded On...        | By...  |
+|----------------------------|----------------|--------------------------|--------|
+| Iteration Planning Meeting | Goals for this iteration | Iteration Plan | Team Leader  |
+|                            | Features, tasks, milestone |              |        |
+|                           
+| Perform Tasks	             |source code, document, diagram |VC, wiki |assignee |
+| Code Freeze	             | Completed and tested code| VC           | Team    |
+| Demonstration              | Demo to stakeholders | Record feedback  | Technical Lead |
+| Iteration Review           | Iteration Report	    | project documents	| Team |
