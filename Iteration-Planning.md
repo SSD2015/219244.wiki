@@ -54,10 +54,8 @@ Update your risk assessment:
 
 | Activity                   | Results in...  | Is Recorded On...        | By...  |
 |----------------------------|----------------|--------------------------|--------|
-| Iteration Planning Meeting | Goals for this iteration | Iteration Plan | Team Leader  |
-|                            | Features, tasks, milestone |              |        |
-|                           
-| Perform Tasks	             |source code, document, diagram |VC, wiki |assignee |
+| Iteration Planning Meeting | Goals for this iteration, features, tasks, milestone | Iteration Plan | Team Leader  |
+| Perform Tasks	             |source code, document, diagrams |VC, wiki |assignee |
 | Code Freeze	             | Completed and tested code| VC           | Team    |
 | Demonstration              | Demo to stakeholders | Record feedback  | Technical Lead |
 | Iteration Review           | Iteration Report	    | project documents	| Team |
