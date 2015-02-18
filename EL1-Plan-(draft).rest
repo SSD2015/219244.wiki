@@ -1,0 +1,22 @@
+Outline
+-------
+- The iteration will be two weeks, starting from February 19th.
+
+
+Iteration EL1 (Elaboration) deliverables
+----------------------------------------
+
+In the lab
+~~~~~~~~~~
+
+- iteration plan with milestones
+- established issue tracking
+
+Post-iteration
+~~~~~~~~~~~~~~
+
+In two weeks, you need to have
+
+- working, deployable website
+- 1–2 most important use-case done
+- demo software
