@@ -1,6 +1,6 @@
 ## Iteration Workflow
 
-Here is a minimal workflow for an iterative software process.
+Here is a minimal workflow for our iterative software process.
 
 ### Iteration Planning Meeting
 At the start of each iteration, the team meets to plan the objectives and work for the iteration. In the meeting:  
