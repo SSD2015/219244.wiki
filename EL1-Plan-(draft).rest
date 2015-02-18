@@ -11,6 +11,7 @@ In the lab
 
 - iteration plan with milestones
 - established issue tracking
+- issues for EL1 planned on GitHub
 
 Post-iteration
 ~~~~~~~~~~~~~~
@@ -20,3 +21,4 @@ In two weeks, you need to have
 - working, deployable website
 - 1–2 most important use-case done
 - demo software
+- updated iteration plan with unplanned tasks documented
