@@ -1,6 +1,7 @@
-Outline
--------
-- The iteration will be two weeks, starting from February 19th.
+You are starting the first elaboration iteration (EL1) where you must
+design and implement some features of your application.
+
+The iteration will be **two weeks** in duration, starting from February 19th.
 
 
 Iteration EL1 (Elaboration) deliverables
