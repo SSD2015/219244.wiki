@@ -43,13 +43,18 @@ Questions we will ask are:
 * What problems did you encounter? What lessons learned?
 * What will you do next week?
 
-## Review at End of Iteration
+## End of Iteration Review and Retrospective
 At the end of the iteration you should review what you achieved. Did you complete the milestone? Are there any unfinished tasks or features? (move them to next iteration)
 
 Update your risk assessment: 
 * What risks have were reduced or eliminated last week? 
 * Do you identify any new risks? (record them) 
 * What is your top risk now?
+
+**Retrospective**: also reflect and discuss what you learned,
+and how to improve your software process for the next iteration.
+What practices worked well and what didn't? Should you change
+some practices to be more efficient?
 
 
 | Activity                   | Results in...  | Is Recorded On...        | By...  |
