@@ -1,5 +1,5 @@
 
-| # | Team   | Framework   | EL1 Plan |
+| # | Team   | Framework   | EL1 Milestones |
 | ---:| ---- | --------- | ---------|
 | 1. | __[2Big2Slim][]__ | Grails |
 | 2. | __[JDED][]__      | JSF    |
