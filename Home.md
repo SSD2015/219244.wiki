@@ -1,4 +1,4 @@
-Link to Team Repositories
+Team Repositories
 =====
 
 | # | Team   | Framework   | EL1 Plan |
