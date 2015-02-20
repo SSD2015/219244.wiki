@@ -1,1 +1,1 @@
-[Intro to Play Framework)(https://docs.google.com/document/d/1u5nmmmio4bIgbIiZJB_UmXP9gX_ZrWBqEIguHj5Whhs)
+[Intro to Play Framework](https://docs.google.com/document/d/1u5nmmmio4bIgbIiZJB_UmXP9gX_ZrWBqEIguHj5Whhs)
