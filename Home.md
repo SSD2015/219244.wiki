@@ -1,5 +1,3 @@
-Team Repositories
-=====
 
 | # | Team   | Framework   | EL1 Plan |
 | ---:| ---- | --------- | ---------|
