@@ -1,6 +1,6 @@
 
-| # | Team   | Framework   | EL1 Milestones |
-| ---:| ---- | --------- | ---------|
+| # | Team   | Framework   |    TA    | EL1 Milestones |
+| ---:| ---- | --------- |:---------:|----------------|
 | 1. | __[2Big2Slim][]__ | Grails |
 | 2. | __[JDED][]__      | JSF    |
 | 3. | __[FatCat][]__     | Play   |
