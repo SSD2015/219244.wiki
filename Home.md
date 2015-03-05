@@ -1,14 +1,14 @@
 
 | #   | Team              | Framework |  TA  | EL1 Milestones |
 | ---:| ----------------- | --------- |:----:|----------------|
-| 1.  | __[2Big2Slim][]__ | Play      | Map  |
-| 2.  | __[JDED][]__      | Play      | Map  |
-| 3.  | __[FatCat][]__    | Play      | Thai |
-| 4.  | __[Saint4][]__    | Play      | Thai |
-| 5.  | __[TheFrank][]__  | Play      | Map  |
-| 6.  | __[GG][]__        | Play      | Thai |
-| 7.  | __[Malee][]__     | Play      | Thai |
-| 8.  | __[Manat][]__     | Play      | Map  |
+| 1.  | __[2Big2Slim][]__ | Play      | Thai |
+| 2.  | __[JDED][]__      | Play      | Thai |
+| 3.  | __[FatCat][]__    | Play      | Map  |
+| 4.  | __[Saint4][]__    | Play      | Map  |
+| 5.  | __[TheFrank][]__  | Play      | Thai |
+| 6.  | __[GG][]__        | Play      | Map  |
+| 7.  | __[Malee][]__     | Play      | Map  |
+| 8.  | __[Manat][]__     | Play      | Thai |
 
 
 
