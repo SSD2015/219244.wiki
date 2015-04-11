@@ -99,13 +99,13 @@ Incorporate ideas into your next (and last) round of software development.
 |           | __[Malee][]__     |                                    |
 
 ### Voting Criterion
-1. Best app for use at ExceedCamp 2015.
+1. **Best app for use at ExceedCamp 2015.**
 
-### Contestant Rating
-1. Ease of use - how easy is to understand how to vote and actually vote?
-2. Feedback - is it clear what you have voted on? Does app give feedback?
-3. Completeness of implementation.
-4. Security.
+### Contestant Rating Criteria
+1. **Ease of use** - how easy is to understand how to vote and actually vote? Is there clear feedback on what you have done so far?
+2. **Reliability/Stability** - can you smoothly complete voting without information loss?
+3. **Completeness of implementation** - does it have the features required by customer?
+4. **Security**.
 
 ### Voters and Passwords
 To be added.
