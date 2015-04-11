@@ -3,8 +3,8 @@
 You are going to vote on the class projects using ExceedVote!
 
 * There are 2 rounds of voting: Preliminary and Finals.
+* In the Preliminary Round, teams are divided into 2 divisions.  The Preliminary Round voting will be used to choose 2 finalists from each division.
 * Before each voting there will be a "Preview Period" to try out the apps, so you can decide how you want to vote.
-* Everyone should give feedback. Report problems, suggestions, and bugs.
 
 ## Schedule for _Voting for ExceedVote_
 
