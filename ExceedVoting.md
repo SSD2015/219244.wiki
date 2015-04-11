@@ -57,7 +57,7 @@ You should archive the voting results (database) and record of logins.  This is 
 ### 4. Prepare for Final Round
 Finalists should reconfigure their apps.
 
-1.Add the final 4 contestants, add all class members and TA/instructor as voters, set the voting criteria.
+1. Add the final 4 contestants, add all class members and TA/instructor as voters, set the voting criteria.
 2. Post your application URL and "sysadmin" contact information on class wiki.
 
 ### 5. Final Preview Period
