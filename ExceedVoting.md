@@ -24,7 +24,7 @@ You are going to vote on the class projects using ExceedVote!
 | 23 April      | Retrospective   | Discuss and record experience in using ExceedVote, to help improve actual ExceedCamp voting. |
 
 
-### Prepare Preview
+### 1. Prepare Preview
 Prepare your application for the preliminary round.
 
 1. Add contestants (4 ExceedVote teams), voters, and voting criteria.
@@ -38,42 +38,42 @@ This is them time for "visiting" the applications and trying them out.
 
 **Voters:** Login to each of the 4 apps you will be voting on.  Try them out. Report problems to contact person for each team.  Post bugs as issues.
 
-### Preliminary Round of Voting
+### 2. Preliminary Round of Voting
 Vote for the 4 teams (contestants) in the division you are assigned as voter.
 
 1. Please vote 4 times (once using each of the 4 applications), and vote the same way each time.
 2. Example: login to ExceedVote A and vote for A, B, C, and D.  Then login to ExceedVote B and vote for A, B, C, and D, casting the same votes as you did on the previous site (ExceedVote A).   Repeat this process for ExceedVote C and D.
 3. Please record your votes and ratings on paper, in case we need to check the accuracy later.
 
-### Preliminary Results
+### 3. Preliminary Results
 
 1. The top 2 contestants from each division are chosen for the final round.
 2. In case of a tie for second place, the instructor and TA votes will be used to break the tie.
 
-### Preliminary Result Archive
+#### Archive the Preliminary Result
 
-You should archive the voting results (database).  This is one of the customer's requirements, and you may want to examine results before next iteration of development.
+You should archive the voting results (database) and record of logins.  This is one of the customer's requirements, and you may want to examine results before next iteration of development.
 
-### Prepare for Final Round
+### 4. Prepare for Final Round
 Finalists should reconfigure their apps.
 
 1.Add the final 4 contestants, add all class members and TA/instructor as voters, set the voting criteria.
 2. Post your application URL and "sysadmin" contact information on class wiki.
 
-### Final Preview Period
+### 5. Final Preview Period
 **Contestants:**  
 Start you apps. Allow logins and mock voting.
 
 **Everyone (voters):**
 Login to the final 4 apps and try them out. The finalists may have fixed bugs since the Preliminary round, so you should login again.
 
-### Final Round Voting
+### 6. Final Round Voting
 This will be done in lab.
 
 1. Everyone login to all 4 finalist apps and vote.
 2. Please cast the *same* vote using each of the 4 finalists' ExceedVote apps.
 
-### Final Results and Review
+### 7. Final Results and Review
 Review the results in class.
 
 Discuss experience and how to make actual voting at ExceedCamp smooth and efficient.
