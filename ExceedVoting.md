@@ -32,11 +32,11 @@ Prepare your application for the preliminary round.
 3. Post your application URL and "sysadmin" contact information on class wiki. Be careful about posting email addresses.
 
 ### Preview Period
-This is them time for "visiting" the applications and trying them out.
+During this time voters can "visit" the applications to try them out. You can place votes, but the votes don't count yet. The Preview Period is like viewing the projects at ExceedCamp. 
 
 **Contestants:** Deploy your applications and enable login/voting.
 
-**Voters:** Login to each of the 4 apps you will be voting on.  Try them out. Report problems to contact person for each team.  Post bugs as issues.
+**Voters:** Login to each of the 4 apps you will be voting on. Try them out. Report problems to contact person for each team.  Post bugs as issues.
 
 ### 2. Preliminary Round of Voting
 Vote for the 4 teams (contestants) in the division you are assigned as voter.
@@ -50,9 +50,9 @@ Vote for the 4 teams (contestants) in the division you are assigned as voter.
 1. The top 2 contestants from each division are chosen for the final round.
 2. In case of a tie for second place, the instructor and TA votes will be used to break the tie.
 
-#### Archive the Preliminary Result
+#### Archive the Preliminary Results
 
-You should archive the voting results (database) and record of logins.  This is one of the customer's requirements, and you may want to examine results before next iteration of development.
+You should archive the voting results (database) and record of logins.  This is one of the customer's requirements, and you may want to review the results before next iteration of development.
 
 ### 4. Prepare for Final Round
 Finalists should reconfigure their apps.
@@ -82,6 +82,7 @@ Incorporate ideas into your next (and last) round of software development.
 
 ---
 ## Contestants for Preliminary Round
+
 * There are 2 divisions with 4 projects (contestants) in each division.
 * Team members in Division 1 will vote for projects in Division 2. Team members in Division 2 will vote for projects in Division 1.
 * Instructor and TAs can vote in both divisions. 
