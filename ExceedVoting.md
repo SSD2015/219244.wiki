@@ -11,7 +11,7 @@ You are going to vote on the class projects using ExceedVote!
 
 | Dates         | Activity        | Description                       | 
 | ------------  | --------------- | ----------------------------------|
-| before 18 Apr | Prepare Preview | Configure your application. Add contestants, voters, and criteria. |
+| before 18 Apr | Prepare Preview | Configure your application. Add contestants, voters, and criteria (see below). |
 | 18-19 April   | Preview         | All apps are up and running with mock voting. Voters login to each app and try them. Report problems. |
 | 20 April      | Prepare Prelims | Reset vote counts, deploy bug fixes. |
 | 20 April      | Preliminary Voting | Voting by Division. Everyone votes for 4 contestants, and you have to vote (identically) 4 times! Report bugs and problems.|
@@ -46,16 +46,18 @@ Vote for the 4 teams (contestants) in the division you are assigned as voter.
 3. Please record your votes and ratings on paper, in case we need to check the accuracy later.
 
 ## Preliminary Results
+
 1. The top 2 contestants from each division are chosen for the final round.
 2. In case of a tie for second place, the instructor and TA votes will be used to break the tie.
 
-## Preliminary Result Archiving
-You should archive the results (database).  This is one of the customer's requirements, and you may want to examine results before next iteration of development.
+## Preliminary Result Archive
+
+You should archive the voting results (database).  This is one of the customer's requirements, and you may want to examine results before next iteration of development.
 
 ## Prepare for Final Round
 Finalists should reconfigure their apps.
 
-1. Finalists add the final 4 contestants, add all class members and TA/instructor as voters, set the voting criteria.
+1.Add the final 4 contestants, add all class members and TA/instructor as voters, set the voting criteria.
 2. Post your application URL and "sysadmin" contact information on class wiki.
 
 ## Final Preview Period
@@ -80,9 +82,9 @@ Incorporate ideas into your next (and last) round of software development.
 
 ---
 ## Contestants for Preliminary Round
-
+* There are 2 divisions with 4 projects in each division.
 * Every team member in Divison 1 will vote for projects in Division 2. Every team member in Division 2 will vote for projects in Division 1.
-* Instructor and TAs vote in both divisions. 
+* Instructor and TAs can vote in both divisions. 
 
 | Division  | Contestants       | Voters                   |
 | ----------| ----------------- | -------------------------|
@@ -95,20 +97,20 @@ Incorporate ideas into your next (and last) round of software development.
 |           | __[GG][]__        |                                    |
 |           | __[Malee][]__     |                                    |
 
-**Voting Criterion**
-1. Best choice for use at ExceedCamp 2015.
+### Voting Criterion
+1. Best app for use at ExceedCamp 2015.
 
-**Contestant Rating**
-1. Ease of voting - how easy is to understand how to vote and actually vote?
+### Contestant Rating
+1. Ease of use - how easy is to understand how to vote and actually vote?
 2. Feedback - is it clear what you have voted on? Does app give feedback?
-2. Completeness of implementation.
-3. Security.
+3. Completeness of implementation.
+4. Security.
 
-## Voters and Passwords
+### Voters and Passwords
 To be added.
 
 ## TODO
-We need a mechanism to collect and review logins, to see who actually participated in the "preview" sessions.
+We need a mechanism so we can collect and review logins to each app, to see who actually participated in the "preview" sessions.
 
 
 [Manat]:      https://github.com/SSD2015/TeamManat
