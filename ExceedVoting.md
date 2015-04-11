@@ -1,10 +1,10 @@
 # Voting for ExceedVote
 
-You are going to vote on your ExceedVote projects using your ExceedVote!
+You are going to vote on the class projects using ExceedVote!
 
 * Every team will deploy their project (and publish the URL).
-* Every student will login to the other projects and try them out. And try to break them, too.
-* After trying out all projects, login and vote on all projects.
+* Every student will login to several projects and try them out. Try to **break them**, too.
+* After trying out all projects (preview period), login and vote on all projects (voting period).
 * You need to vote for *all* projects using *each* project. That means you need to cast the same votes several times (sorry about that).
     * Example: you need to vote for projects A, B, C, D.   Login to project site A and vote for A, B, C, D.  Next login to project site B and vote for A, B, C, D again using exactly the same votes (so we can cross-check the results).  Next login to project site C and vote for A, B, C, D again. Finally, vote again on project site D.
 * If you find bugs, open an issue on the team's project site!  You get credit for reporting bugs.
