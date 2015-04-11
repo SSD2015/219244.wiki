@@ -3,9 +3,9 @@
 You are going to vote on the class projects using ExceedVote!
 
 * There will 2 rounds of voting: Preliminary and Finals.
-* Before each voting period there will be a "Preview Period" to login and try out the apps, so you know how you want to vote.
+* Before each voting there will be a "Preview Period" to try out the apps, so you can decide how you want to vote.
 * Everyone should give feedback. Report problems, suggestions, and bugs.
-* Between the Preliminary and Finals, teams may fix bugs and deploy improvements.
+* Between the Preliminary and Final rounds, teams may fix bugs and deploy improvements.
 
 ## Schedule for _Voting for ExceedVote_
 
