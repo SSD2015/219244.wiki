@@ -2,26 +2,23 @@
 
 You are going to vote on the class projects using ExceedVote!
 
-* Every team will deploy their project (and publish the URL).
-* Every student will login to several projects and try them out. Try to **break them**, too.
-* After trying out all projects (preview period), login and vote on all projects (voting period).
-* You need to vote for *all* projects using *each* project. That means you need to cast the same votes several times (sorry about that).
-    * Example: you need to vote for projects A, B, C, D.   Login to project site A and vote for A, B, C, D.  Next login to project site B and vote for A, B, C, D again using exactly the same votes (so we can cross-check the results).  Next login to project site C and vote for A, B, C, D again. Finally, vote again on project site D.
-* If you find bugs, open an issue on the team's project site!  You get credit for reporting bugs.
-* If you have difficulty using the application (such as can't login), tell them on their wiki and email to the Team's "sysadmin".
+* There will 2 rounds of voting: Preliminary and Finals.
+* Before each voting period there will be a "Preview Period" to login and try out the apps, so you know how you want to vote.
+* Everyone should give feedback. Report problems, suggestions, and bugs.
+* Between the Preliminary and Finals, teams may fix bugs and deploy improvements.
 
-## Schedule for `Voting for ExceedVote`
+## Schedule for _Voting for ExceedVote_
 
 | Dates         | Activity        | Description                       | 
 | ------------  | --------------- | ----------------------------------|
 | before 18 Apr | Prepare Preview | Configure your application. Add contestants, voters, and criteria. |
-| 18-19 April   | Preview         | All apps are up and running with mock voting.  Voters login to each app and try them. Report problems. |
-| 20 April      | Prepare Prelim  | Reset vote counts, deploy bug fixes. |
-| 20 April      | Prelim Voting   | Voting by Division. Everyone votes for 4 contestants, and you have to vote 4 times! Report bugs and problems.|
-| 20 April,18:00| Prelim Closed   | Voting is closed. Results are available. Results compared across 4 apps in each division (should be same). |
-| 21 April      | Prelim Results  | Finalists from each division selected. |
-| 21 April      | Prepare Finals  | Finalists configure applications. Add contestants, voters, and criteria. Deploy bug fixes. |
-| 22 April      | Final Preview   | Apps are up and running with mock voting. Voters login to each finalist and try them. Report problems. |
+| 18-19 April   | Preview         | All apps are up and running with mock voting. Voters login to each app and try them. Report problems. |
+| 20 April      | Prepare Prelims | Reset vote counts, deploy bug fixes. |
+| 20 April      | Preliminary Voting | Voting by Division. Everyone votes for 4 contestants, and you have to vote (identically) 4 times! Report bugs and problems.|
+| 20 April 18:00| Prelim Closed   | Voting is closed. Results are available. Results compared across 4 apps in each division (should be same). |
+| 21 April      | Finalists Announced | Finalists from each division announced. |
+| 21 April      | Prepare Finals  | Finalists configure your applications. Add contestants, voters, and criteria for final round. |
+| 22 April      | Final Preview   | Apps are up and running with mock voting. Voters login to each finalist and try them. |
 | 23 April      | Final Voting    | Vote for finalists during lab. |
 | 23 April 10:00| Finals closed   | Voting closed. Results compared across the 4 finalist apps. |
 | 23 April      | Retrospective   | Discuss and record experience in using ExceedVote, to help improve actual ExceedCamp voting. |
