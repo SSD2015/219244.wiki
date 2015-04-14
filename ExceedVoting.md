@@ -10,16 +10,16 @@ We are going to vote on the class projects using ExceedVote!
 ---
 ## Contestants and Voters for Preliminary Round
 
-| Division  | Contestants       | Voters                   |
-| ----------| ----------------- | -------------------------|
-| Division 1| __[Saint4][]__    | Everyone in GG, TheFrank, Malee, JDED, |
-|           | __[Manat][]__     | and Saran, Thai, Keeratipong, Jim. |
-|           | __[2Big2Slim][]__ |                                |
-|           | __[FatCat][]__    |                                |
-| Division 2| __[GG][]__        | Everyone in Saint4, Manat, 2Big2Slim, FatCat,  |
-|           | __[TheFrank][]__  | and Saran, Thai, Keeratipong, Jim. |
-|           | __[Malee][]__     |   
-|           | __[JDED][]__      |                                    |
+| Division  | Contestants     | Voters                   |
+| ----------| --------------- | -------------------------|
+| Division 1| [Saint4][]      | Everyone in GG, TheFrank, Malee, JDED, |
+|           | [Manat][]       | and Saran, Thai, Keeratipong, Jim. |
+|           | [2Big2Slim][]   |                                |
+|           | [FatCat][]      |                                |
+| Division 2| [GG][]          | Everyone in Saint4, Manat, 2Big2Slim, FatCat,  |
+|           | [TheFrank][]    | and Saran, Thai, Keeratipong, Jim. |
+|           | [Malee][]       |   
+|           | [JDED][]        |                                    |
 
 
 **Please email Jim for a CSV file containing logins and passwords.**
