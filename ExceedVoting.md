@@ -12,11 +12,11 @@ We are going to vote on the class projects using ExceedVote!
 
 | Division  | Contestants     | Voters                   |
 | ----------| --------------- | -------------------------|
-| Division 1| [Saint4][]      | Everyone in GG, TheFrank, Malee, JDED, |
+| **Division 1**| [Saint4][]      | Everyone in GG, TheFrank, Malee, JDED, |
 |           | [Manat][]       | and Saran, Thai, Keeratipong, Jim. |
 |           | [2Big2Slim][]   |                                |
 |           | [FatCat][]      |                                |
-| Division 2| [GG][]          | Everyone in Saint4, Manat, 2Big2Slim, FatCat,  |
+| **Division 2**| [GG][]          | Everyone in Saint4, Manat, 2Big2Slim, FatCat,  |
 |           | [TheFrank][]    | and Saran, Thai, Keeratipong, Jim. |
 |           | [Malee][]       |   
 |           | [JDED][]        |                                    |
