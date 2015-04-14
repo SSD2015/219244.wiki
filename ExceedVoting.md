@@ -1,11 +1,26 @@
 # Voting for ExceedVote
 
-You are going to vote on the class projects using ExceedVote!
+We are going to vote on the class projects using ExceedVote!
 
 * There are 2 rounds of voting: Preliminary and Finals.
-* In the Preliminary Round, teams are divided into 2 divisions.  The Preliminary Round voting will be used to choose 2 finalists from each division.
-* Before each voting there will be a "Preview Period" to try out the apps, so you can decide how you want to vote.
-* The goal is to get experience in actually using your apps, to make them better.  And have some fun.
+* In the Preliminary Round, teams are divided into 2 divisions.  In the Final Round, the top 2 teams from each division (based on preliminary voting) will compete.
+* Before voting there will be a "Preview Period" so everyone can try out the apps.  Everyone should login and try each of the 4 apps you will be voting/rating.
+* During Voting, you need to login to _each_ of the 4 apps and submit your votes/ratings.  We want the results to be the same using each app, so you should make the exact same votes on each of the 4 apps.
+
+## Contestants and Voters for Preliminary Round
+
+| Division  | Contestants       | Voters                   |
+| ----------| ----------------- | -------------------------|
+| Division 1| __[2Big2Slim][]__ | Everyone in FatCat, Saint4, GG, Malee, |
+|           | __[JDED][]__      | and Saran, Thai, Aj. Panpiti, Jim. |
+|           | __[TheFrank][]__  |                                |
+|           | __[Manat][]__     |                                |
+| Division 2| __[FatCat][]__    | Everyone in 2Big2Slim, JDED, TheFrank, Manat.  |
+|           | __[Saint4][]__    | and Saran, Thai, Aj. Panpiti, Jim. |
+|           | __[GG][]__        |                                    |
+|           | __[Malee][]__     |   
+
+**Please email Jim for a CSV file containing logins and passwords.**
 
 ## Schedule for _Voting for ExceedVote_
 
@@ -23,42 +38,61 @@ You are going to vote on the class projects using ExceedVote!
 | 23 April 10:00| Final Voting Closed   | Voting closed. Results compared across the 4 finalist apps. |
 | 23 April      | Retrospective   | Discuss and record experience in using ExceedVote, to help improve actual ExceedCamp voting. |
 
-
 ### 1. Prepare Preview
-Prepare your application for the preliminary round.
+Each team, prepare your application for the preliminary round.
 
 1. Add contestants (4 ExceedVote teams), voters, and voting criteria.
-2. Test that you can deploy your application.
+    * Use the table above for what contestants (Teams) and voters you need to add.
+2. Test that you can deploy your application. Test that people can login.
 3. Post your application URL and "sysadmin" contact information on class wiki. Be careful about posting email addresses.
 
-### Preview Period
-During this time voters can "visit" the applications to try them out. You can place votes, but the votes don't count yet. The Preview Period is like viewing the projects at ExceedCamp. 
+#### Voting Criterion(only one)
+1. **Best app for use at ExceedCamp 2015.**
 
-**Contestants:** Deploy your applications and enable login/voting.
+#### Contestant Rating Criteria
+1. **Ease of use** - how easy is to understand how to vote and actually vote? How easy is navigation? Is there clear feedback on what you have done so far?
+2. **Reliability/Stability** - can you smoothly complete voting without information loss? Does app prevent submission of invalid data?
+3. **Completeness of implementation** - does it have the features required by customer?
+4. **Security** - does application prevent unauthorized access? Can you logout of application? Hint: Look at the project's routes file on Github. Try to directly access URLs without logging in.
 
-**Voters:** Login to each of the 4 apps you will be voting on. Try them out. Report problems to contact person for each team.  Post bugs as issues.
+### 2. Preview Period (everyone)
+The Preview Period is like viewing the projects at ExceedCamp. 
 
-### 2. Preliminary Round of Voting
-Vote for the 4 teams (contestants) in the division you are assigned as voter.
+**Contestants:** 
+1. Deploy your applications and enable login & voting.
 
-1. Please vote 4 times (once using each of the 4 applications), and vote the same way each time.
-2. Example: login to ExceedVote A and vote for A, B, C, and D.  Then login to ExceedVote B and vote for A, B, C, and D, casting the same votes as you did on the previous site (ExceedVote A).   Repeat this process for ExceedVote C and D.
+**Everyone:**
+1. Login to each app you will be voting for. Navigate around and try voting/rating. (Votes won't be counted now.)
+2. If you find any bugs, create issues on the team's Github project.
+3. If you can't login/vote, email to the team's Sysadmin and CC: to jebrucker and TAs.
+4. Try to break the app. Access URLs without logging in, enter invalid data, vote after the preview period is over.
+
+### 3. Preliminary Round of Voting
+**Contestants:** 
+1. Reset all vote counts. (remove votes from preview period)
+2. Deploy your applications and enable login & voting.  Keep a log file of who logged in and who voted.
+
+**Everyone:**
+1. Please login to each of the 4 apps in division where you are a voter, and make the **same votes/rating** on each app.  This is so we can compare results.
+2. Example: login to ExceedVote A and vote for A, B, C, and D.  Then login to ExceedVote B and vote for A, B, C, and D, casting the same votes/ratings as you did on the previous site (ExceedVote A).   Repeat this process for ExceedVote C and D.
 3. Please record your votes and ratings on paper, in case we need to check the accuracy later.
+4. Report bugs as issues on the team's Github project. Report problems by email.
 
-### 3. Preliminary Results
+### 4. Preliminary Results (after voting)
 
-1. The top 2 contestants from each division are chosen for the final round.
-2. In case of a tie for second place, the instructor and TA votes will be used to break the tie.
-
-#### Archive the Preliminary Results
-
-You should archive the voting results (database) and record of logins.  This is one of the customer's requirements, and you may want to review the results before next iteration of development.
+**Each team**
+1. Post the results.  You should have a URL for this.
+2. Send the results and a summary of log file (showing who logged in/voted) to TAs.
+3. **Archive the Results**.  Create an archive (backup) of the voting results (database) and record of logins.  This is one of the customer's requirements.
 
 ### 4. Prepare for Final Round
-Finalists should reconfigure their apps.
+1. The top 2 contestants from each division will be posted for final round.
+    * In case of a tie, the instructor and TA votes will be used to break the tie.
 
-1. Add the final 4 contestants, add all class members and TA/instructor as voters, set the voting criteria.
-2. Post your application URL and "sysadmin" contact information on class wiki.
+**Finalists Teams:**
+1. Add the final 4 contestants to your app.
+2. Add the entire class and TA/instructor as voters, reset the voting criteria.
+3. Post your application URL and "sysadmin" contact information on class wiki.
 
 ### 5. Final Preview Period
 **Contestants:**  
@@ -87,25 +121,9 @@ Incorporate ideas into your next (and last) round of software development.
 * Team members in Division 1 will vote for projects in Division 2. Team members in Division 2 will vote for projects in Division 1.
 * Instructor and TAs can vote in both divisions. 
 
-| Division  | Contestants       | Voters                   |
-| ----------| ----------------- | -------------------------|
-| Division 1| __[2Big2Slim][]__ | Everyone in FatCat, Saint4, GG, Malee, |
-|           | __[JDED][]__      | and Saran, Thai, Aj. Panpiti, Jim. |
-|           | __[TheFrank][]__  |                                |
-|           | __[Manat][]__     |                                |
-| Division 2| __[FatCat][]__    | Everyone in 2Big2Slim, JDED, TheFrank, Manat.  |
-|           | __[Saint4][]__    | and Saran, Thai, Aj. Panpiti, Jim. |
-|           | __[GG][]__        |                                    |
-|           | __[Malee][]__     |                                    |
+                                 |
 
-### Voting Criterion
-1. **Best app for use at ExceedCamp 2015.**
 
-### Contestant Rating Criteria
-1. **Ease of use** - how easy is to understand how to vote and actually vote? Is there clear feedback on what you have done so far?
-2. **Reliability/Stability** - can you smoothly complete voting without information loss?
-3. **Completeness of implementation** - does it have the features required by customer?
-4. **Security**.
 
 ### Voters and Passwords
 To be added.
