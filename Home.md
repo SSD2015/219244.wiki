@@ -7,7 +7,7 @@ Each team please add URL for voting and how to contact you in case of problems l
 |            | [Saint4][]        |                                 |                |
 |            | [FatCat][]        |                                 |                |
 |            | [Manat][]         |                                 |                |
-| **Division 2** | [GG][]        |                                 |                |
+| **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | manatsawin gmail  |
 |            | [TheFrank][]      |                                 |                |
 |            | [Malee][]         |                                 |                |
 |            | [JDED][]          |                                 |                |
