@@ -29,7 +29,7 @@ We are going to vote on the class projects using ExceedVote!
 
 | Dates         | Activity        | Description                       | 
 | ------------  | --------------- | ----------------------------------|
-| before 18 Apr | Prepare Preview | Configure your application. Add contestants, voters, and criteria (see below). |
+| before 18 Apr | Prepare app for try-out. | Configure your application. Add contestants, voters, and voting criteria (see below). OK to deploy now. |
 | 18-19 April   | Preview         | All apps are up and running with mock voting. Voters login to each app and try them. Report problems. |
 | 20 April      | Prepare for Prelim Voting | Reset vote counts, deploy bug fixes. |
 | 20 April      | Preliminary Voting | Voting by Division. Everyone votes for 4 contestants, and you have to vote (identically) 4 times! Report bugs and problems.|
@@ -43,21 +43,22 @@ We are going to vote on the class projects using ExceedVote!
 
 ---
 ### 1. Prepare Preview
-Each team, prepare your application for the preliminary round.
+Each team, prepare your application for the preliminary voting.
 
 1. Add contestants (4 ExceedVote teams), voters, and voting criteria.
     * Use the table above for what contestants (Teams) and voters you need to add.
 2. Test that you can deploy your application. Test that people can login.
-3. Post your application URL and how to contact a "sysadmin" (for login problems) on class wiki. Be careful about posting email addresses.
+3. Post your application URL and how to contact a "sysadmin" (for login problems) on [class wiki](https://github.com/SSD2015/219244/wiki). Be careful about posting email addresses.
 
 #### Voting Criterion 
-1. **Best app for use at ExceedCamp 2015.**
+1. **Best app for use at ExceedCamp.**
 
 #### Contestant Rating Criteria
 1. **Ease of use** - how easy is to understand how to vote and actually vote? How easy is navigation? Is there clear feedback on what you have done so far?
-2. **Reliability/Stability** - can you smoothly complete voting without information loss? Does app prevent submission of invalid data?
-3. **Completeness of implementation** - does it have the features required by customer?
+2. **Reliability/Stability** - can you smoothly login and complete voting without information loss? Does app prevent submission of invalid data?
+3. **Completeness** - does it have the features required by customer?
 4. **Security** - does application prevent unauthorized access? Can you logout of application? Hint: Look at the project's routes file on Github. Try to directly access URLs without logging in.
+5. **Quality of UI** - does it have consistent look? Can use on different size screens?  Is important info clearly displayed? Is navigation provided and clear (not using browser "back" button).
 
 ### 2. Preview Period (everyone)
 The Preview Period is like viewing the projects at ExceedCamp. 
