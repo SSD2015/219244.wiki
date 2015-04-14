@@ -50,7 +50,7 @@ Each team, prepare your application for the preliminary round.
 2. Test that you can deploy your application. Test that people can login.
 3. Post your application URL and how to contact a "sysadmin" (for login problems) on class wiki. Be careful about posting email addresses.
 
-#### Voting Criterion(only one)
+#### Voting Criterion 
 1. **Best app for use at ExceedCamp 2015.**
 
 #### Contestant Rating Criteria
