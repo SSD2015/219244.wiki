@@ -1,3 +1,5 @@
+### Where to Vote
+Each team please add URL for voting and how to contact you in case of problems logging in or voting.
 
 | Division   | Team              | URL for Voting                  | Contact (for problems) |
 | -----------| ----------------- | --------------------------------|----------------|
