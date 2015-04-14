@@ -47,7 +47,7 @@ Each team, prepare your application for the preliminary round.
 1. Add contestants (4 ExceedVote teams), voters, and voting criteria.
     * Use the table above for what contestants (Teams) and voters you need to add.
 2. Test that you can deploy your application. Test that people can login.
-3. Post your application URL and "sysadmin" contact information on class wiki. Be careful about posting email addresses.
+3. Post your application URL and how to contact a "sysadmin" (for login problems) on class wiki. Be careful about posting email addresses.
 
 #### Voting Criterion(only one)
 1. **Best app for use at ExceedCamp 2015.**
