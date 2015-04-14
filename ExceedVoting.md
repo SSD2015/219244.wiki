@@ -12,14 +12,15 @@ We are going to vote on the class projects using ExceedVote!
 
 | Division  | Contestants       | Voters                   |
 | ----------| ----------------- | -------------------------|
-| Division 1| __[2Big2Slim][]__ | Everyone in FatCat, Saint4, GG, Malee, |
-|           | __[JDED][]__      | and Saran, Thai, Aj. Panpiti, Jim. |
-|           | __[TheFrank][]__  |                                |
-|           | __[Manat][]__     |                                |
-| Division 2| __[FatCat][]__    | Everyone in 2Big2Slim, JDED, TheFrank, Manat.  |
-|           | __[Saint4][]__    | and Saran, Thai, Aj. Panpiti, Jim. |
-|           | __[GG][]__        |                                    |
+| Division 1| __[Saint4][]__    | Everyone in GG, TheFrank, Malee, JDED, |
+|           | __[Manat][]__     | and Saran, Thai, Keeratipong, Jim. |
+|           | __[2Big2Slim][]__ |                                |
+|           | __[FatCat][]__    |                                |
+| Division 2| __[GG][]__        | Everyone in Saint4, Manat, 2Big2Slim, FatCat,  |
+|           | __[TheFrank][]__  | and Saran, Thai, Keeratipong, Jim. |
 |           | __[Malee][]__     |   
+|           | __[JDED][]__      |                                    |
+
 
 **Please email Jim for a CSV file containing logins and passwords.**
 
