@@ -6,6 +6,7 @@ We are going to vote on the class projects using ExceedVote!
 * In the Preliminary Round, teams are divided into 2 divisions.  In the Final Round, the top 2 teams from each division (based on preliminary voting) will compete.
 * Before voting there will be a "Preview Period" so everyone can try out the apps.  Everyone should login and try each of the 4 apps you will be voting/rating.
 * During Voting, login to _each_ of the 4 apps (URLs are posted [here](https://github.com/SSD2015/219244/wiki/Home)) and submit your votes/ratings.  Make exactly the same votes/ratings on all 4 sites, so that the results reported by each app should be identical.
+* Help each other by reporting bugs and problems.  Report bugs as issues on the team's Github repo, and report problems, experience, impressions on https://groups.google.com/forum/#!forum/ssd2015 (Google Group).
 
 ---
 ## Contestants and Voters for Preliminary Round
@@ -22,7 +23,7 @@ We are going to vote on the class projects using ExceedVote!
 |           | [JDED][]        |                                    |
 
 
-**Please email Jim for a CSV file containing logins and passwords.**
+**Please see the [Google Group](https://groups.google.com/forum/#!forum/ssd2015) and your email about login credentials. Email Jim for a file containing logins and passwords.**
 
 ---
 ## Schedule for _Voting for ExceedVote_
@@ -48,7 +49,8 @@ Each team, prepare your application for the preliminary voting.
 1. Add contestants (4 ExceedVote teams), voters, and voting criteria.
     * Use the table above for what contestants (Teams) and voters you need to add.
 2. Test that you can deploy your application. Test that people can login.
-3. Post your application URL and how to contact a "sysadmin" (for login problems) on [class wiki](https://github.com/SSD2015/219244/wiki). Be careful about posting email addresses.
+3. Please keep a **log** of all logins and votes.  You can do this by configuring the Logback tool included with by Play.
+4. Post your application URL and how to contact a "sysadmin" (for login problems) on [class wiki](https://github.com/SSD2015/219244/wiki). Be careful about posting email addresses.
 
 #### Voting Criterion 
 1. **Best app for use at ExceedCamp.**
@@ -70,41 +72,42 @@ The Preview Period is like viewing the projects at ExceedCamp.
 **Everyone:**
 
 1. Login to each app you will be voting for. Navigate around and try voting/rating. (Votes won't be counted now.)
-2. If you find any bugs, create issues on the team's Github project.
-3. If you can't login/vote, email to the team's Sysadmin and CC: to jebrucker and TAs.
-4. Try to break the app. Access URLs without logging in, enter invalid data, vote after the preview period is over.
+2. If you find a bug, open an issue on the team's Github project.
+3. If you can't login/vote, report it on the [Google SSD2015 Group](https://groups.google.com/forum/#!forum/ssd2015) and also contact the team's "sysadmin".  Email jim and TAs if the team doesn't fix the problem.
+4. Try to break the app. Access URLs without logging in, enter invalid data, vote after the preview period is over. (Hint: look at the project's `conf/routes` file to find what URLs is uses.)
 
 ### 3. Preliminary Round of Voting
 **Contestants:**  
 
 1. Reset all vote counts. (remove votes from preview period)
-2. Deploy your applications and enable login & voting.  Keep a log file of who logged in and who voted.
-3. Don't deploy any bug fixes during voting unless people can't login/vote at all.
+2. If necessary, deploy bug fixes from the preview period.  
+3. Keep a **log** (log file or database entries) of who logged in and who voted.
+4. Don't deploy any bug fixes after voting starts, unless people really can't login/vote.
 
 **Everyone:**
 
 1. Please login to each of the 4 apps in division where you are a voter, and make the **same votes/rating** on each app.  This is so we can compare results.
 2. Example: login to ExceedVote A and vote for A, B, C, and D.  Then login to ExceedVote B and vote for A, B, C, and D, casting the same votes/ratings as you did on the previous site (ExceedVote A).   Repeat this process for ExceedVote C and D.
 3. Please record your votes and ratings on paper, in case we need to check the accuracy later.
-4. Report bugs as issues on the team's Github project. Report problems by email.
+4. Report bugs as issues on the team's Github project. Report problems and feedback to [Google Group](https://groups.google.com/forum/#!forum/ssd2015).
 
 ### 4. Preliminary Results (after voting)
 
 **Each team**
 
-1. Post the results.  You should have a URL for this.
-2. Send the results and a summary of log file (showing who logged in/voted) to TAs.
+1. Post the voting results.  You should have a URL for this.
+2. Send a summary of the login data (log file or data from database) showing who logged in/voted to TAs.
 3. **Archive the Results**.  Create an archive (backup) of the voting results (database) and record of logins.  This is one of the customer's requirements.
 
 ### 4. Prepare for Final Round
 1. The top 2 contestants from each division will be posted for final round.
     * In case of a tie, the instructor and TA votes will be used to break the tie.
 
-**Finalists Contestants:**
+**Finalist Contestants:**
 
 1. Add the final 4 contestants to your app.
 2. Add the entire class and TA/instructor as voters, reset the voting criteria.
-3. Post your application URL and "sysadmin" contact information on class wiki.
+3. Update your application URL and "sysadmin" contact information on [wiki](https://github.com/SSD2015/219244/wiki/Home).
 
 ### 5. Final Preview Period
 **Contestants:**  
@@ -113,19 +116,20 @@ The Preview Period is like viewing the projects at ExceedCamp.
 **Everyone:**  
 1. Login to the final 4 apps and try them out. 
     * Even if you have used the app before, the finalists may have fixed bugs, so you should try each app again.
-2. Report bugs as issues on team's Github project.
+2. Report bugs as issues on team's Github project. Give feedback on Google Group.
 
 ### 6. Final Round Voting
-This will be done in lab.
+This will be done in lab on 23 April.
 
-1. Everyone login to all 4 finalist apps and vote.
-2. Please cast the *same* vote using each of the 4 finalists' ExceedVote apps.
+1. Teams can demo the administrative interface to class. This is an important feature we couldn't test before.
+    * If you have a mobile interface, you can demo that, too.
+2. Everyone login to all 4 finalist apps and vote.
+3. Please cast the *same* vote using each of the 4 finalists' ExceedVote apps.
 
 ### 7. Final Results and Review
 1. Review the results in class.
 2. Discuss experience and how to make actual voting at ExceedCamp smooth and efficient.
 3. Incorporate ideas into your next (and last) round of software development.
-
 
 
 [Manat]:      https://github.com/SSD2015/TeamManat
