@@ -78,6 +78,13 @@ The Preview Period is like viewing/trying projects at ExceedCamp.
 3. If you can't login/vote, report it on the [Google SSD2015 Group](https://groups.google.com/forum/#!forum/ssd2015) and also contact the team's "sysadmin".  Email jim and TAs if the team doesn't fix the problem.
 4. Try to break the app. Access URLs without logging in, enter invalid data, vote after the preview period is over. (Hint: look at the project's `conf/routes` file to find what URLs is uses.)
 
+#### After the Preview
+**Teams:**  
+Post the results of mock voting.
+
+**Everyone:**   
+Check the results.  Are they the same on all 4 sites in same division?  Are they complete?
+
 ### 3. Preliminary Round of Voting
 **Contestants:**  
 
@@ -111,16 +118,18 @@ The Preview Period is like viewing/trying projects at ExceedCamp.
 2. Add the entire class and TA/instructor as voters, reset the voting criteria.
 3. Update your application URL and "sysadmin" contact information on [wiki](https://github.com/SSD2015/219244/wiki/Home).
 
-### 5. Final Preview Period
+### 5. Final Round Preview
 **Contestants:**  
+
 1. Start you apps. Allow logins and mock voting.
 
 **Everyone:**  
+
 1. Login to the final 4 apps and try them out. 
     * Even if you have used the app before, the finalists may have fixed bugs, so you should try each app again.
 2. Report bugs as issues on team's Github project. Give feedback on Google Group.
 
-### 6. Final Round Voting
+### 6. Final Round of Voting
 This will be done in lab on 23 April.
 
 1. Teams can demo the administrative interface to class. This is an important feature we couldn't test before.
