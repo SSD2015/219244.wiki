@@ -1,5 +1,9 @@
+## [Exceed Voting](ExceedVoting)
+Details of the assignment are [here](ExccedVoting).
+
 ### Where to Vote
-Each team please add URL for voting and how to contact you in case of problems logging in or voting.
+* Each team please add URL for voting and how to contact you in case of problems logging in or voting.
+* You can add additional URLs for more info about your project.
 
 | Division   | Team              | URL for Voting                  | Contact (for problems) |
 | -----------| ----------------- | --------------------------------|----------------|
@@ -12,15 +16,14 @@ Each team please add URL for voting and how to contact you in case of problems l
 |            | [Malee][]         |                                 |                |
 |            | [JDED][]          |                                 |                |
 
+### How to Login
 
+Your login credential is sent by email.  If a team is using KU logins for authentication that's OK, but please post a notice for everyone.
 
+### How to Report Problems and Give Feedback
 
-
-
-
-
-
-
+1. Please post feedback for everyone to see on the Google Group {ssd2015](https://groups.google.com/forum/#!forum/ssd2015).
+2. Report bug(s) by opening an issue on the Team's Github repository.
 
 
 
