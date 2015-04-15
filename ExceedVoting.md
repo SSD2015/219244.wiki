@@ -23,7 +23,7 @@ We are going to vote on the class projects using ExceedVote!
 |           | [JDED][]        |                                    |
 
 
-**Please see the [Google Group](https://groups.google.com/forum/#!forum/ssd2015) and your email about login credentials. Email Jim for a file containing logins and passwords.**
+**Please see the [Google Group](https://groups.google.com/forum/#!forum/ssd2015) and your email for login credentials to use in voting. Email Jim for a file containing logins and passwords.**
 
 ---
 ## Schedule for _Voting for ExceedVote_
