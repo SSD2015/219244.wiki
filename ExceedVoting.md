@@ -32,6 +32,7 @@ We are going to vote on the class projects using ExceedVote!
 | ------------  | --------------- | ----------------------------------|
 | before 18 Apr | Prepare app for try-out. | Configure your application. Add contestants, voters, and voting criteria (see below). OK to deploy now. |
 | 18-19 April   | Preview         | All apps are up and running with mock voting. Voters login to each app and try them. Report problems. |
+| 19 April 17:00 | End of Preview  | End preview voting. Post the "results" so people can see how well results are reported.  Let teams login and view their ratings. |
 | 19-20 April    | Prepare for Prelim Voting | Reset vote counts, deploy bug fixes. |
 | 20 April 9:00  | Start of Preliminary Round of Voting | Voting by Division. Everyone votes for 4 contestants, and you have to vote (identically) 4 times! Report bugs and problems.|
 | 20 April 18:00| End of Prelim Voting  | Voting is closed. Results are available on each of the apps. Compare results for all 4 apps in same division (should be same). Send voting logs to instructor and TAs. |
@@ -64,7 +65,7 @@ Each team, prepare your application for the preliminary voting.
 5. **Quality of UI** - does it have consistent look? Can use on different size screens?  Is important info clearly displayed? Is navigation provided and clear (not using browser "back" button).
 
 ### 2. Preview Period (everyone)
-The Preview Period is like viewing the projects at ExceedCamp. 
+The Preview Period is like viewing/trying projects at ExceedCamp. 
 
 **Contestants:** 
 
