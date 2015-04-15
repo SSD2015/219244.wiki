@@ -5,7 +5,7 @@ We are going to vote on the class projects using ExceedVote!
 * There are 2 rounds of voting: Preliminary and Finals.
 * In the Preliminary Round, teams are divided into 2 divisions.  In the Final Round, the top 2 teams from each division (based on preliminary voting) will compete.
 * Before voting there will be a "Preview Period" so everyone can try out the apps.  Everyone should login and try each of the 4 apps you will be voting/rating.
-* During Voting, you need to login to _each_ of the 4 apps and submit your votes/ratings.  We want the results to be the same using each app, so you should make the exact same votes on each of the 4 apps.
+* During Voting, login to _each_ of the 4 apps (URLs are posted [here](https://github.com/SSD2015/219244/wiki/Home)) and submit your votes/ratings.  Make exactly the same votes/ratings on all 4 sites, so that the results reported by each app should be identical.
 
 ---
 ## Contestants and Voters for Preliminary Round
