@@ -2,7 +2,7 @@
 Details of the assignment are [here](ExccedVoting).
 
 ### Where to Vote
-* Each team please add URL for voting and how to contact you in case of problems logging in or voting.
+* Each team please add URL for where your application is deployed (for ExceedVoting). Also how to contact you in case of problems logging in or voting. You can use email, Facebook, or other means.
 * You can add additional URLs for more info about your project.
 
 | Division   | Team              | URL for Voting                  | Contact (for problems) |
@@ -24,7 +24,6 @@ Your login credential is sent by email.  If a team is using KU logins for authen
 
 1. Please post feedback for everyone to see on the Google Group {ssd2015](https://groups.google.com/forum/#!forum/ssd2015).
 2. Report bug(s) by opening an issue on the Team's Github repository.
-
 
 
 ## Feedback on Assignments
