@@ -32,13 +32,14 @@ We are going to vote on the class projects using ExceedVote!
 | ------------  | --------------- | ----------------------------------|
 | before 18 Apr | Prepare app for try-out. | Configure your application. Add contestants, voters, and voting criteria (see below). OK to deploy now. |
 | 18-19 April   | Preview         | All apps are up and running with mock voting. Voters login to each app and try them. Report problems. |
-| 20 April      | Prepare for Prelim Voting | Reset vote counts, deploy bug fixes. |
-| 20 April      | Preliminary Voting | Voting by Division. Everyone votes for 4 contestants, and you have to vote (identically) 4 times! Report bugs and problems.|
-| 20 April 18:00| Prelim Voting Closed   | Voting is closed. Results are available. Results compared across 4 apps in each division (should be same). |
+| 19-20 April    | Prepare for Prelim Voting | Reset vote counts, deploy bug fixes. |
+| 20 April 9:00  | Start of Preliminary Round of Voting | Voting by Division. Everyone votes for 4 contestants, and you have to vote (identically) 4 times! Report bugs and problems.|
+| 20 April 18:00| End of Prelim Voting  | Voting is closed. Results are available on each of the apps. Compare results for all 4 apps in same division (should be same). Send voting logs to instructor and TAs. |
 | 21 April      | Finalists Announced | Finalists from each division announced. |
 | 21 April      | Prepare for Final Voting  | Finalists configure your applications. Add contestants, voters, and criteria for final round. |
 | 22 April      | Final Preview   | Apps are up and running with mock voting. Voters login to each finalist and try them. |
-| 23 April      | Final Voting    | Vote for finalists during lab. |
+| 23 April (Lab)     | Demo    | Demo admin interface in lab. Optional demo mobile version of your app. |
+| 23 April (Lab)     | Final Voting    | Vote for finalists during lab. |
 | 23 April 10:00| Final Voting Closed   | Voting closed. Results compared across the 4 finalist apps. |
 | 23 April      | Retrospective   | Discuss and record experience in using ExceedVote, to help improve actual ExceedCamp voting. |
 
