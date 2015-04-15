@@ -67,12 +67,10 @@ Each team, prepare your application for the preliminary voting.
 ### 2. Preview Period (everyone)
 The Preview Period is like viewing/trying projects at ExceedCamp. 
 
-**Contestants:** 
-
+**Contestants:**   
 1. Deploy your applications and enable login & voting.
 
-**Everyone:**
-
+**Everyone:**   
 1. Login to each app you will be voting for. Navigate around and try voting/rating. (Votes won't be counted now.)
 2. If you find a bug, open an issue on the team's Github project.
 3. If you can't login/vote, report it on the [Google SSD2015 Group](https://groups.google.com/forum/#!forum/ssd2015) and also contact the team's "sysadmin".  Email jim and TAs if the team doesn't fix the problem.
@@ -86,15 +84,13 @@ Post the results of mock voting.
 Check the results.  Are they the same on all 4 sites in same division?  Are they complete?
 
 ### 3. Preliminary Round of Voting
-**Contestants:**  
-
+**Contestants:**    
 1. Reset all vote counts. (remove votes from preview period)
 2. If necessary, deploy bug fixes from the preview period.  
 3. Keep a **log** (log file or database entries) of who logged in and who voted.
 4. Don't deploy any bug fixes after voting starts, unless people really can't login/vote.
 
-**Everyone:**
-
+**Everyone:**   
 1. Please login to each of the 4 apps in division where you are a voter, and make the **same votes/rating** on each app.  This is so we can compare results.
 2. Example: login to ExceedVote A and vote for A, B, C, and D.  Then login to ExceedVote B and vote for A, B, C, and D, casting the same votes/ratings as you did on the previous site (ExceedVote A).   Repeat this process for ExceedVote C and D.
 3. Please record your votes and ratings on paper, in case we need to check the accuracy later.
@@ -102,29 +98,25 @@ Check the results.  Are they the same on all 4 sites in same division?  Are they
 
 ### 4. Preliminary Results (after voting)
 
-**Each team**
-
+**Each team**   
 1. Post the voting results.  You should have a URL for this.
 2. Send a summary of the login data (log file or data from database) showing who logged in/voted to TAs.
 3. **Archive the Results**.  Create an archive (backup) of the voting results (database) and record of logins.  This is one of the customer's requirements.
 
-### 4. Prepare for Final Round
+### 4. Prepare for Final Round  
 1. The top 2 contestants from each division will be posted for final round.
     * In case of a tie, the instructor and TA votes will be used to break the tie.
 
-**Finalist Contestants:**
-
+**Finalist Contestants:**   
 1. Add the final 4 contestants to your app.
 2. Add the entire class and TA/instructor as voters, reset the voting criteria.
 3. Update your application URL and "sysadmin" contact information on [wiki](https://github.com/SSD2015/219244/wiki/Home).
 
 ### 5. Final Round Preview
-**Contestants:**  
-
+**Contestants:**    
 1. Start you apps. Allow logins and mock voting.
 
-**Everyone:**  
-
+**Everyone:**    
 1. Login to the final 4 apps and try them out. 
     * Even if you have used the app before, the finalists may have fixed bugs, so you should try each app again.
 2. Report bugs as issues on team's Github project. Give feedback on Google Group.
