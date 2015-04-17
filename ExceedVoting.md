@@ -60,10 +60,10 @@ Each team, prepare your application for the preliminary voting.
 
 #### Contestant Rating Criteria
 1. **Ease of use** - how easy is to understand how to vote and actually vote? How easy is navigation? Is there clear feedback on what you have done so far?
-2. **Reliability/Stability** - can you smoothly login and complete voting without information loss? Does app prevent submission of invalid data?
+2. **Reliability/Stability** - can you smoothly login and complete voting? Does app prevent submission of invalid data?
 3. **Completeness** - does it have the features required by customer?
-4. **Security** - does application prevent unauthorized access? Can you logout of application? Hint: Look at the project's routes file on Github. Try to directly access URLs without logging in.
-5. **Quality of UI** - does it have consistent look? Can use on different size screens?  Is important info clearly displayed? Is navigation provided and clear (not using browser "back" button).
+4. **Security** - does application prevent unauthorized access? Can you logout of application? Hint: Look at the project's routes file on Github. Try to directly access the URLs without logging in.
+5. **Quality of UI** - does it have consistent look? Can use on different size screens?  Is important info clearly displayed? Is navigation clearly provided (not using browser "back" button)?
 
 ### 2. Preview Period (everyone)
 The Preview Period is like viewing/trying projects at ExceedCamp. 
@@ -72,7 +72,7 @@ The Preview Period is like viewing/trying projects at ExceedCamp.
 1. Deploy your applications and enable login & voting.
 
 **Everyone:**   
-1. Login to each app you will be voting for. Navigate around and try voting/rating. (Votes won't be counted now.)
+1. Login to each app you will be voting for. Navigate around and try voting/rating. These are mock votes, they won't count toward preliminaries.
 2. If you find a bug, open an issue on the team's Github project.
 3. If you can't login/vote, report it on the [Google SSD2015 Group](https://groups.google.com/forum/#!forum/ssd2015) and also contact the team's "sysadmin".  Email jim and TAs if the team doesn't fix the problem.
 4. Try to break the app. Access URLs without logging in, enter invalid data, vote after the preview period is over. (Hint: look at the project's `conf/routes` file to find what URLs is uses.)
@@ -86,9 +86,9 @@ Check the results.  Are they the same on all 4 sites in same division?  Are they
 
 ### 3. Preliminary Round of Voting
 **Contestants:**    
-1. Reset all vote counts. (remove votes from preview period)
+1. Remove mock votes from the preview period, so everyone can vote again.
 2. If necessary, deploy bug fixes from the preview period.  
-3. Keep a **log** (log file or database entries) of who logged in and who voted.
+3. Keep a **log** (log file or database entries) of who logs in and who votes.
 4. Don't deploy any bug fixes after voting starts, unless people really can't login/vote.
 
 **Everyone:**   
