@@ -12,7 +12,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 |            | [FatCat][]        |                                 |                |
 |            | [Manat][]         |                                 |                |
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | manatsawin gmail  |
-|            | [TheFrank][]      | m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 |
+|            | [TheFrank][]      | https://m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 |
 |            | [Malee][]         |                                 |                |
 |            | [JDED][]          |                                 |                |
 
