@@ -9,7 +9,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 | -----------| ----------------- | --------------------------------|----------------|
 | **Division 1** | [2Big2Slim][] | http://2big2slim.linuxd.org:9090 | punpikorn.r (KU mail) |
 |            | [Saint4][]        | http://exceedvote.teamsaint4.tk/ | Runyasak Chaengnaimuang (facebook)|
-|            | [FatCat][]        | http://128.199.70.167/       |  Nichy Han (facebook) 0868829557              |
+|            | [FatCat][]        | http://128.199.70.167       |  Nichy Han (facebook) 0868829557              |
 |            | [Manat][]         | http://exceed.givto.me/         |https://www.facebook.com/dsiplay?fref=ts                |
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | manatsawin gmail  |
 |            | [TheFrank][]      | http://m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 |
