@@ -7,7 +7,7 @@ Details of the assignment are [here](ExccedVoting).
 
 | Division   | Team              | URL for Voting                  | Contact (for problems) |
 | -----------| ----------------- | --------------------------------|----------------|
-| **Division 1** | [2Big2Slim][] | http://2big2slim.linuxd.org:9090 | punpikorn.r@ku.th |
+| **Division 1** | [2Big2Slim][] | http://2big2slim.linuxd.org:9090 | punpikorn.r (KU mail) |
 |            | [Saint4][]        |                                 |                |
 |            | [FatCat][]        |                                 |                |
 |            | [Manat][]         |                                 |                |
