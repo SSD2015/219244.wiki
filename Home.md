@@ -1,5 +1,5 @@
 ## [Exceed Voting](ExceedVoting)
-Details of the assignment are [here](ExccedVoting).
+Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/ExceedVoting).
 
 ### Where to Vote
 * Each team please add URL for where your application is deployed (for ExceedVoting). Also how to contact you in case of problems logging in or voting. You can use email, Facebook, or other means.
