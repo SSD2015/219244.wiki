@@ -12,7 +12,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 |            | [FatCat][]        | http://128.199.70.167       |  Nichy Han (facebook)          |
 |            | [Manat][]         | http://exceed.givto.me/         |https://www.facebook.com/dsiplay?fref=ts  (Who the heck is this?)  |
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | manatsawin gmail  |
-|            | [TheFrank][]      | http://m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 (Thanachote) |
+|            | [TheFrank][]      | http://m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 (Thanachote) or thanachot7 gmail |
 |            | [Malee][]         | https://radiant-garden-4592.herokuapp.com | Tanatorn (Facebook) |
 |            | [JDED][]          | https://fierce-mountain-7190.herokuapp.com | nookskill hotmail |
 
