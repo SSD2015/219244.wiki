@@ -14,7 +14,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | manatsawin gmail  |
 |            | [TheFrank][]      | http://m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 (Thanachote) |
 |            | [Malee][]         | https://radiant-garden-4592.herokuapp.com | Tanatorn (Facebook) |
-|            | [JDED][]          | https://gentle-citadel-6149.herokuapp.com/ | Supayut Raksuk (Facebook:https://www.facebook.com/nookskill) |
+|            | [JDED][]          | https://fierce-mountain-7190.herokuapp.com | Supayut Raksuk (Facebook:https://www.facebook.com/nookskill) |
 
 ### How to Login
 
