@@ -13,7 +13,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 |            | [Manat][]         | http://exceed.givto.me/         | chinnaporn.s (KU mail)  |
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | manatsawin gmail  |
 |            | [TheFrank][]      | http://m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 (Thanachote) or thanachot7 gmail |
-|            | [Malee][]         | https://malee.asuscomm.com:8050| Neen Tanatorn (Facebook) |
+|            | [Malee][]         | http://malee.asuscomm.com:8050/| Neen Tanatorn (Facebook) |
 |            | [JDED][]          | https://fierce-mountain-7190.herokuapp.com | nookskill hotmail |
 
 ### How to Login
