@@ -5,7 +5,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 | Division   | Team              | URL for Voting                  | Results? |
 | -----------| ----------------- | --------------------------------|----------------|
 | **Division 1** | [2Big2Slim][] | http://2big2slim.linuxd.org:9000|site down   |
-|            | [Saint4][]        | http://exceedvote.teamsaint4.tk/| site down|
+|            | [Saint4][]        | http://teamsaint4.tk:9000| site down|
 |            | [FatCat][]        | http://128.199.70.167       |  Manat (7), FatCat (2)    |
 |            | [Manat][]         | http://exceed.givto.me/         | site up, no results  |
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | 1.GG(15) 2.Malee(5) 3.TheFrank(0) 4.JDED(0) best app |
