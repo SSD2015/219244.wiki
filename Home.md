@@ -1,6 +1,18 @@
 ## [Exceed Voting](ExceedVoting)
 Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/ExceedVoting).
 
+### Results
+| Division   | Team              | URL for Voting                  | Results? |
+| -----------| ----------------- | --------------------------------|----------------|
+| **Division 1** | [2Big2Slim][] | http://2big2slim.linuxd.org:9000|site down   |
+|            | [Saint4][]        | http://exceedvote.teamsaint4.tk/| site down|
+|            | [FatCat][]        | http://128.199.70.167       |  Manat (7), FatCat (2)    |
+|            | [Manat][]         | http://exceed.givto.me/         | site up, no results  |
+| **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | 1.GG 2.TheFrank 3.Malee 4.JDED |
+|            | [TheFrank][]      | http://m.exceedvote2015.cf             | GG (13), Malee (5), Frank (1) - best UI of results |
+|            | [Malee][]         | http://malee.asuscomm.com:8050/| no results page |
+|            | [JDED][]          | https://fierce-mountain-7190.herokuapp.com | no results page |
+
 ### Where to Vote
 * Each team please add URL for where your application is deployed (for ExceedVoting). Also how to contact you in case of problems logging in or voting. You can use email, Facebook, or other means.
 * You can add additional URLs for more info about your project.
