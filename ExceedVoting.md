@@ -9,6 +9,36 @@ We are going to vote on the class projects using ExceedVote!
 * Help each other by reporting bugs and problems.  Report bugs as issues on the team's Github repo, and report problems, experience, impressions on https://groups.google.com/forum/#!forum/ssd2015 (Google Group).
 
 ---
+### Finalists
+The final 4 are:  FatCat, Manat, GG, and Malee.
+
+Thanks to everyone who voted, and who actively worked to improve their projects.
+
+### Voting Criteria for Final Round
+These are all **rating** type criteria:
+
+1. Suitability for use at eXceedCamp
+   -  without any more development, how suitable do you think this app
+is for eXceedCamp?
+2. Ease of Voting and Rating
+   - how easy to login and vote/rate without any prior knowledge of
+how to use the app?
+3. Reliability
+   - if you disconnect before completing all votes, can you login
+again and continue?
+   - does the app appear to faithfully record votes/ratings?
+4. Quality of UI, navigation, and feedback
+    - is it clear that your vote is submitted? (if you come back to
+the same item again,
+     does it show what you selected previously?)
+    - is there always navigation between screens? (not using browser
+"back" button)
+    - does the first screen after login show what you can do?
+5. Ease of configuration
+   - we'll let the teams demo that themselves by having a mini vote in
+class, topic TBA.
+
+---
 ## Contestants and Voters for Preliminary Round
 
 | Division  | Contestants     | Voters                   |
