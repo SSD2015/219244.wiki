@@ -1,4 +1,34 @@
-## [Exceed Voting](ExceedVoting)
+## [Exceed Voting Final Round](ExceedVoting)
+
+| Team              | URL for Voting                  | Results? |
+| ----------------- | --------------------------------|----------------|
+| [FatCat][]        | http://128.199.70.167       |     |
+| [Manat][]         | http://exceed.givto.me/         |   |
+| [GG][]        | https://gg.whs.in.th/mobile/    |  
+| [Malee][]         | http://malee.asuscomm.com:8050/|  |
+
+#### Rating Criteria for Finals
+1. Suitability for use at eXceedCamp
+   -  without any more development, how suitable do you think this app
+is for eXceedCamp?
+2. Ease of Voting and Rating
+   - how easy to login and vote/rate without any prior knowledge of
+how to use the app?
+3. Reliability
+   - if you disconnect before completing all votes, can you login
+again and continue?
+   - does the app appear to faithfully record votes/ratings?
+4. Quality of UI, navigation, and feedback
+    - is it clear that your vote is submitted? (if you come back to
+the same item again,
+     does it show what you selected previously?)
+    - is there always navigation between screens? (not using browser
+"back" button)
+    - does the first screen after login show what you can do?
+5. Ease of configuration
+    - how easy is it to add voters, criteria, teams?
+
+## [Exceed Voting Preliminary Round](ExceedVoting)
 Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/ExceedVoting).
 
 ### Results
