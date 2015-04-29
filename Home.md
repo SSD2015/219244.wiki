@@ -1,11 +1,11 @@
 ## [Exceed Voting Final Round](ExceedVoting)
 
-| Team              | URL for Voting                  | Results? |
-| ----------------- | --------------------------------|----------------|
-| [FatCat][]        | http://128.199.70.167       |     |
-| [Manat][]         | http://exceed.givto.me/         |   |
-| [GG][]        | https://gg.whs.in.th/mobile/    |  
-| [Malee][]         | http://malee.asuscomm.com:8050/|  |
+| Team              | URL for Voting                  | Result   |
+| ----------------- | --------------------------------|----------|
+| [FatCat][]        | http://128.199.70.167           |  3rd     |
+| [Manat][]         | http://exceed.givto.me/         |  2nd     |
+| [GG][]            | https://gg.whs.in.th/mobile/    |  1st     | 
+| [Malee][]         | http://malee.asuscomm.com:8050/ |  3rd     |
 
 #### Rating Criteria for Finals
 1. Suitability for use at eXceedCamp
