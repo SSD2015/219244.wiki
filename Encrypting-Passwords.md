@@ -16,7 +16,7 @@ Team Manat uses the [jBCrypt](http://www.mindrot.org/projects/jBCrypt/)
 library for this. jBCrypt uses Bruce Schneier's `Blowfish` hashing algorithm.
 Here is partial code from their `User` class:
 
-```
+```java
 package models;
 import org.mindrot.jbcrypt.BCrypt;
 ...
@@ -40,8 +40,7 @@ public class User extends Model {
 ```
 They use `BCrypt.hashpw` to encrypt the user's password before persisting it.
 When the user logs in, the application calls this method:
-```
-#!java
+```java
     /**
      * Authenticate a user by username and password.
      * @return User that matches parameters or null if no match.
@@ -49,7 +48,7 @@ When the user logs in, the application calls this method:
     public static User authenticate(String username, String passwd) {
         User user = User.find.where().eq("username", username).findUnique();
         if (user == null) return null;
-        if (BCrypt.checkpw(passwd, user.password)) return user;
+        if ( BCrypt.checkpw(passwd, user.password) ) return user;
         return null;
     }
 ```
