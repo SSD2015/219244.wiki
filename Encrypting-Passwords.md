@@ -55,3 +55,13 @@ When the user logs in, the application calls this method:
 If someone steals Team Manat's database, they would have to crack passwords
 by brute force.  The Blowfish algorithm is designed to be slow, making it harder
 to crack in this way.
+
+## Resource
+There are several libraries that provide encryption (hashing) including
+jBCrypt and Spring Framework's crypto library.
+
+To use jBCrypt, add this to your application `build.sbt` file:
+```
+libraryDependencies +=  "org.mindrot" % "jbcrypt" % "0.3m"
+```
+(jBcrypt 0.4 is available on the http://mindrot.org but not in public repositories yet.)
