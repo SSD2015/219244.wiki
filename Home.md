@@ -1,5 +1,8 @@
 ## [Exceed Voting Final Round](ExceedVoting)
 
+All four applications were very good, and each has some best-of-kind features.
+Any of these four is fit for use at eXceed Camp. 
+
 | Team              | URL for Voting                  | Result   |
 | ----------------- | --------------------------------|----------|
 | [FatCat][]        | http://128.199.70.167           |  3rd     |
