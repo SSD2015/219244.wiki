@@ -38,15 +38,23 @@ In this code, the responsibility for authenticating users is handled by the `Use
 
 1. To enable the implementation to change, let's reassign the responsibility to a new class
 named `Authenticator`:
-
+```java
 public class Authenticator {
     public User authenticate(String username, String password);
     . . .
 }
+```
 
 **QUESTION:** What design principles (GRASP or other) are being used here?
 
 2. Just reassigning the job to `Authenticator` doesn't help much. We need a way to vary the authenticator.
+```java
+// in Application.authenticate (controller)...
+   Authenticator auth = new Authenticator();
+   User user = auth.authenticate(username, password);
+   if (user == null) ...
+```
+
 A good mechanism for this is a _Factory Method_.  The usage in our `Application` controller will look something like this:
 ```java
     User user = Authenticator.getInstance().authenticate( username, password);
