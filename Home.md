@@ -1,3 +1,10 @@
+## End of Semester Exceed Voting 
+
+1. How to vote.
+2. Voting Criteria.
+3. Rating Criteria.
+
+
 ## [Exceed Voting Final Round](ExceedVoting)
 
 All four applications were very good, and each has some best-of-kind features.
