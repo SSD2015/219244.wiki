@@ -8,7 +8,7 @@ This is an experiment, so don't work on the master branch.
 
 ### Identify the Responsibility to Reassign
 
-Most codes have a route to handle logins (from a Form) something like this:
+Most ExceedVote projects have a route to handle logins (from a view) something like this:
 ```
 GET    /login                     controllers.Application.login()
 POST   /authenticate              controllers.Application.authenticate()
@@ -35,9 +35,10 @@ public static Result authenticate( ) {
 }
 ```
 In this code, the responsibility for authenticating users is handled by the `User` class.
+Since its in the User class, its difficult to change without modifying the code for `User`.
 
-1. To enable the implementation to change, let's reassign the responsibility to a new class
-named `Authenticator`:
+1. To enable the implementation of authentication to change,
+let's reassign the responsibility to a new class named `Authenticator`:
 ```java
 public class Authenticator {
     public User authenticate(String username, String password);
@@ -47,21 +48,22 @@ public class Authenticator {
 
 **QUESTION:** What design principles (GRASP or other) are being used here?
 
-2. Just reassigning the job to `Authenticator` doesn't help much. We need a way to vary the authenticator.
+2. Just reassigning the job to `Authenticator` doesn't help much. We need a way to vary the authenticator.  If we use `new` to create an Authenticator, such as:
 ```java
 // in Application.authenticate (controller)...
    Authenticator auth = new Authenticator();
    User user = auth.authenticate(username, password);
    if (user == null) ...
 ```
+then we'd have to modify the code in the `authenticate` method in order to change authentication.
 
-A good mechanism for this is a _Factory Method_.  The usage in our `Application` controller will look something like this:
+A good mechanism to manage object creation is the _Factory Method_.  The usage in our `Application` controller will look something like this:
 ```java
     User user = Authenticator.getInstance().authenticate( username, password);
 ```
-In this case `Authenticator.getInstance()` is the factory method.  It doesn't actually create an Authenticator, but creates a subclass of Authenticator.
+In this case `Authenticator.getInstance()` is the factory method.  It doesn't necessarily create an Authenticator, but can create a subclass of Authenticator instead.
 
-For design practice, let's define 2 subclasses:
+For design practice, let's define 2 Authenticator subclasses:
 
 `DatabaseAuthenticator` - authenticate using username and password from database table.  
 `ImapAuthenticator` - authenticate using IMAP (such as KU Mail server)  
@@ -72,9 +74,9 @@ For design practice, let's define 2 subclasses:
 
 **QUESTION:**
 Calling `Authenticator.getInstance().authenticate(name,passwd)` adds an extra layer of method calls,
-compared to the original way:  `User.authenticate(name,passwd)`.  What GRASP Principle is this?
+compared to  `User.authenticate(name,passwd)`.  What GRASP Principle is this?
 
-3. Write the code for Authenticator and DatabaseAuthenticator.  In Authenticator you can always create a Database authenticator for now:
+3. Write the code for Authenticator and DatabaseAuthenticator.  In Authenticator you can always create a Database authenticator (we'll fix that later):
 ```java
 public abstract class Authenticator {
 
@@ -88,9 +90,32 @@ public abstract class Authenticator {
 }
 ```
 
-4. Now we are always creating a DatabaseAuthenticator, which is not very flexible.  How can you apply **Protected Variations** so you can easily change the type of concrete Authenticator to something else?
+4. This code always creates a DatabaseAuthenticator, which is not very flexible.  How can you apply **Protected Variations** so you can easily change the type of concrete Authenticator to something else?
+One solution is to use a _properties file_ to specify the name of the actual Authenticator class,
+and dynamically load this class.  This is very common in Java applications.  To change the app,
+you only need to change the properties file.
 
-#### Play Syntax
+In Play, the `conf/application.conf` file is a properties file.  You can add your own properties there.
+For safety, its a good idea to prefix your property names with something specific to your application.
+For example:
+```
+# this is conf/application.conf
+exceed.authenticator=util.DatabaseAuthentictor
+
+5. To read a string-valued property in Play, use:  
+`String value = play.Play.application().configuration().getString("key name");`  
+In this case:  
+`String authclass =  play.Play.application().configuration().getString("exceed.authenticator");
+
+Now you can dynamically load and create an instance of this class:
+```java
+Authenticator auth = (Authentictor) Class.forname( authclass ).newInstance( );
+```
+you should catch exceptions, log them, and then return some default authenticator.
+
+6. Test this by defining a `NoPasswordAuthenticator` that checks only the username, not the password.
+
+#### Accessing Properties in Play
 To access a configuration proerty value from your application `conf/application.conf` file, you can write:
 ```java
 String value = play.Play.application().configuration().getString("key name");
@@ -104,14 +129,4 @@ then you can write:
 ```java
 String authclass = play.Play.application().configuration().getString("exceed.authenticator");
 ```
-
-#### Dynamic Class Loading in Java
-To dynamically load and instantiate a class in Java, you can write:
-```java
-Date date = (Date) Class.forName("java.util.Date").newInstance();
-```
-This creates a new Date object (not very useful since Date is part of the JDK).
-This can throw several exceptions that you must catch.
-
-Use this approach to dynamically create an Authenticator.
 
