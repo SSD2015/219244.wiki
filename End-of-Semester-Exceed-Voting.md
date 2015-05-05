@@ -56,7 +56,7 @@ Reviewing
 Your team members should review 4 other teams that you get to vote according to these criteria.
 Take note of what score you want to rate, and which team you want to vote.
 
-If you find a bug on other team's eXceed Vote application and open an issue there, you will get extra credits.
+__If you find a bug on other team's eXceed Vote application and open an issue on their project, you will get extra credits.__
 
 
 Voting
