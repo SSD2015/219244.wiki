@@ -36,4 +36,8 @@ import static util.ExceedConstants;
 ```
 Using `projectId` in this way is hacky.  Better to apply the _Player-Role Pattern_
 that is used in the JAAS framework (and every other authorization framework)
-and introduced earlier.
+and introduced earlier:
+```java
+        if( currentUser.hasRole(Roles.ADMIN) ) {
+            List<Project> projects = Project.find.all();
+```
