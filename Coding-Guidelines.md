@@ -1,5 +1,5 @@
 Here are some vary common coding guidelines, which you can find many places on the web.
-They are given in books like _Code Complete, 2nd Edn_ and _Clean Code_.
+They are given in books like _Code Complete, 2nd Ed_ and _Clean Code_.
 
 ## Use Named Constants, Not Literals 
 Also known as: _No Magic Numbers_
