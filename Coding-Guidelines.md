@@ -34,6 +34,10 @@ import static util.ExceedConstants;
         if(currentUser.projectId == ADMIN_GROUP ) {
             List<Project> projects = Project.find.all();
 ```
+You should remove the constant literals **everywhere**, not just this class.
+Use the IDE `refactoring` facility to find all occurrences.  Then use `grep` to verify
+that you really corrected them all.
+
 Using `projectId` in this way is hacky.  Better to apply the _Player-Role Pattern_
 that is used in the JAAS framework (and every other authorization framework)
 and introduced earlier:
