@@ -39,30 +39,14 @@ Each team sets up the system according to this table.
 - Easiest to use
 
 
-Reviewing
+Reviewing and Voting
 ---------
-
-| This team… | …will review these teams. |
-| ---------- | ------------------------- |
-| Team2Big2Slim | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
-| TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
-| TeamGG | Team2Big2Slim<br/>TeamFatCat<br/>TeamMalee<br/>TeamSaint4 |
-| TeamJDED | TeamFatCat<br/>TeamGG<br/>TeamManat<br/>TeamSaint4 |
-| TeamMalee | TeamGG<br/>TeamManat<br/>TeamSaint4<br/>TeamTheFrank |
-| TeamManat | Team2Big2Slim<br/>TeamFatCat<br/>TeamJDED<br/>TeamMalee |
-| TeamSaint4 | Team2Big2Slim<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
-| TeamTheFrank | Team2Big2Slim<br/>TeamFatCat<br/>TeamManat<br/>TeamSaint4 |
-
-Your team members should review 4 other teams that you get to vote according to these criteria.
+**Review**:  Team members should review 4 projects that you are going to vote on.
 Take note of what score you want to rate, and which team you want to vote.
 
 __If you find a bug on other team's eXceed Vote application and open an issue on their project, you will get extra credits.__
 
-
-Voting
-------
-
-Final voting will take place at the beginning of the last lab session, and will be done using mobile devices. It should only take a few minutes.
+**Voting**:
 
 | This team… | …will use<br/>eXceedVote by<br/>this team… | …to vote for these teams. |
 | ---------- | ------------------------------------------ | ------------------------- |
