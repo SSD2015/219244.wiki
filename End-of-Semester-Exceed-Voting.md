@@ -10,7 +10,7 @@ Setup
 
 Each team sets up the system according to this table.
 
-|Competition| Team | Teams available for voting |
+|Competition| Voting Platform<br/>(where to vote) | Teams available for voting |
 |-----------| ---- | -------------------------- |
 |1| Team2Big2Slim | TeamGG<br/>TeamManat<br/>TeamSaint4<br/>TeamTheFrank |
 |2| TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
