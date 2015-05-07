@@ -30,14 +30,16 @@ Each team sets up the system according to this table.
 - Security
 - Suitability
 
-
-
 ### Voting Criteria
-
 - Most beautiful UI
 - Most feature-complete
 - Easiest to use
 
+Result Collection
+-----------------
+One person from each Voting Platform (eXceedVote app) please the results for votes on your app here:
+
+https://goo.gl/ewSeui
 
 Reviewing and Voting
 ---------
@@ -59,7 +61,3 @@ __If you find a bug on other team's eXceed Vote application and open an issue on
 | TeamSaint4 | TeamManat | Team2Big2Slim<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
 | TeamTheFrank | TeamJDED | Team2Big2Slim<br/>TeamFatCat<br/>TeamManat<br/>TeamSaint4 |
 
-Result Collection
------------------
-
-A representative from each team will send the voting results to the TA (somehow). Results will be announced when the results from each systems are combined.
