@@ -45,3 +45,55 @@ and introduced earlier:
         if( currentUser.hasRole(Roles.ADMIN) ) {
             List<Project> projects = Project.find.all();
 ```
+
+## Avoid Hidden Assumptions
+
+There is a hidden assumption in this code from TeamMalee:
+```java
+    @Security.Authenticated(Secured.class)
+    public static Result votingResult() {
+        long maxindexProject = 0;
+        long maxindexVote = 0;
+        long maxindexCriteria = 0;
+        List<resultVote> results = new ArrayList<resultVote>();
+
+        List<Project> projectList= Project.find.all();
+        if(projectList.size() > 0) {
+            maxindexProject = projectList.get(projectList.size() - 1).id;
+        }
+
+       ...
+       for (int i=0;i< maxindexProject;i++){
+            Project tempProject = Project.find.byId((long)i+1);
+            if ( tempProject != null ) {
+                resultVote temp = new resultVote(tempProject.name, 0);
+                results.remove(i+1);
+                results.add(i+1, temp);
+            }
+        }
+```
+The hidden (and unnecessary) assumptions are: (1) projects are numbered sequentially from 0, (2) the last project added to list has the largest project id.
+
+The assumptions are unnecessary.  They could write:
+```java
+   List<Project> projectList = Project.find.all();  // poor design: accessing Finder directly.
+    ...
+       for (Project p: projectList){
+           resultVote temp = new resultVote(p.name, 0);
+           Long id = p.id;
+           // use a map from project id to resultVote
+           if (! results.containsKey(id) ) results.put(id, temp);
+        }
+```
+
+## Use Consistent Naming Convention
+
+In TeamMalee's code again:
+1) `resultVote` refers to a class name (see above code). Most class names begin with uppercase, so this one should, too.
+2) Elsewhere in the same controller class:
+```java
+   @Security.Authenticated(Secured.class)
+    public static Result GotoAddProjectPage() {
+        if(session().get("type").equals("Admin")) {
+```
+`GotoAddProjectPage` is a method. It should start with lowercase letter, for consistency with other methods.  "type" and "Admin" are constant literals that would be better as named constants.
