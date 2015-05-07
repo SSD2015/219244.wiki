@@ -48,7 +48,7 @@ __If you find a bug on other team's eXceed Vote application and open an issue on
 
 **Voting**:
 
-| People on<br/>this team… | …will use<br/>eXceedVote by<br/>this team… | …to vote for these teams. |
+| People on<br/>this team… | …will vote on this app… | …to vote/rate these teams. |
 | ---------- | ------------------------------------------ | ------------------------- |
 | Team2Big2Slim | TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
 | TeamFatCat | TeamSaint4 | TeamGG<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
