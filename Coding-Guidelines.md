@@ -88,8 +88,8 @@ The assumptions are unnecessary.  They could write:
 
 ## Use Consistent Naming Convention
 
-In TeamMalee's code again:
-1) `resultVote` refers to a class name (see above code). Most class names begin with uppercase, so this one should, too.
+In TeamMalee's code again:  
+1) `resultVote` refers to a class name (see above code). Most class names begin with uppercase, so this one should, too.  
 2) Elsewhere in the same controller class:
 ```java
    @Security.Authenticated(Secured.class)
