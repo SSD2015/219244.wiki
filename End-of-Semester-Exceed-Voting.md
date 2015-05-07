@@ -10,16 +10,16 @@ Setup
 
 Each team sets up the system according to this table.
 
-| Team | Teams available for voting |
-| ---- | -------------------------- |
-| Team2Big2Slim | TeamGG<br/>TeamManat<br/>TeamSaint4<br/>TeamTheFrank |
-| TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
-| TeamGG | Team2Big2Slim<br/>TeamFatCat<br/>TeamJDED<br/>TeamMalee |
-| TeamJDED | Team2Big2Slim<br/>TeamFatCat<br/>TeamManat<br/>TeamSaint4 |
-| TeamMalee | TeamFatCat<br/>TeamGG<br/>TeamManat<br/>TeamSaint4 |
-| TeamManat | Team2Big2Slim<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
-| TeamSaint4 | TeamGG<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
-| TeamTheFrank | Team2Big2Slim<br/>TeamFatCat<br/>TeamMalee<br/>TeamSaint4 |
+|Competition| Team | Teams available for voting |
+|-----------| ---- | -------------------------- |
+|1| Team2Big2Slim | TeamGG<br/>TeamManat<br/>TeamSaint4<br/>TeamTheFrank |
+|2| TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
+|3| TeamGG | Team2Big2Slim<br/>TeamFatCat<br/>TeamJDED<br/>TeamMalee |
+|4| TeamJDED | Team2Big2Slim<br/>TeamFatCat<br/>TeamManat<br/>TeamSaint4 |
+|5| TeamMalee | TeamFatCat<br/>TeamGG<br/>TeamManat<br/>TeamSaint4 |
+|6|TeamManat | Team2Big2Slim<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
+|7| TeamSaint4 | TeamGG<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
+|8| TeamTheFrank | Team2Big2Slim<br/>TeamFatCat<br/>TeamMalee<br/>TeamSaint4 |
 
 
 ### Rating Criteria
@@ -63,14 +63,3 @@ Result Collection
 -----------------
 
 A representative from each team will send the voting results to the TA (somehow). Results will be announced when the results from each systems are combined.
-
-| This team… | will report voting results for... |
-| ---------- | ----------------------------- |----
-| Team2Big2Slim | TeamGG<br/>TeamManat<br/>TeamSaint4<br/>TeamTheFrank |
-| TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
-| TeamGG | Team2Big2Slim<br/>TeamFatCat<br/>TeamJDED<br/>TeamMalee |
-| TeamJDED | Team2Big2Slim<br/>TeamFatCat<br/>TeamManat<br/>TeamSaint4 |
-| TeamMalee | TeamFatCat<br/>TeamGG<br/>TeamManat<br/>TeamSaint4 |
-| TeamManat | Team2Big2Slim<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
-| TeamSaint4 | TeamGG<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
-| TeamTheFrank | Team2Big2Slim<br/>TeamFatCat<br/>TeamMalee<br/>TeamSaint4 |
