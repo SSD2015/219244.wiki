@@ -10,7 +10,7 @@ Any of these four is fit for use at eXceed Camp.
 
 | Team              | URL for Voting                  | Result   |
 | ----------------- | --------------------------------|----------|
-| [FatCat][]        | hhttp://fatcat.nagi.in.th/      |  3rd     |
+| [FatCat][]        | http://fatcat.nagi.in.th/      |  3rd     |
 | [Manat][]         | http://exceed.givto.me/         |  2nd     |
 | [GG][]            | https://gg.whs.in.th/mobile/    |  1st     | 
 | [Malee][]         | http://malee.asuscomm.com:8050/ |  3rd     |
