@@ -49,7 +49,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | 1.GG(15) 2.Malee(5) 3.TheFrank(0) 4.JDED(0) best app |
 |            | [TheFrank][]      | http://m.exceedvote2015.cf             | GG (13), Malee (5), Frank (1) - best UI of results |
 |            | [Malee][]         | http://malee.asuscomm.com:8050/| no results page |
-|            | [JDED][]          | https://fierce-mountain-7190.herokuapp.com | no results page |
+|            | [JDED][]          | http://128.199.202.67:9000/ | no results page |
 
 ### Where to Vote
 * Each team please add URL for where your application is deployed (for ExceedVoting). Also how to contact you in case of problems logging in or voting. You can use email, Facebook, or other means.
@@ -64,7 +64,7 @@ Details of the assignment are [here](https://github.com/SSD2015/219244/wiki/Exce
 | **Division 2** | [GG][]        | https://gg.whs.in.th/mobile/    | manatsawin gmail  |
 |            | [TheFrank][]      | http://m.exceedvote2015.cf             | https://www.facebook.com/thanachot7 (Thanachote) or thanachot7 gmail |
 |            | [Malee][]         | http://malee.asuscomm.com:8050/| Neen Tanatorn (Facebook) |
-|            | [JDED][]          | https://fierce-mountain-7190.herokuapp.com | nookskill hotmail |
+|            | [JDED][]          | http://128.199.202.67:9000/ | nookskill hotmail |
 
 ### How to Login
 
