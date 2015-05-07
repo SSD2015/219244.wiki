@@ -48,7 +48,7 @@ __If you find a bug on other team's eXceed Vote application and open an issue on
 
 **Voting**:
 
-| This team… | …will use<br/>eXceedVote by<br/>this team… | …to vote for these teams. |
+| People on<br/>this team… | …will use<br/>eXceedVote by<br/>this team… | …to vote for these teams. |
 | ---------- | ------------------------------------------ | ------------------------- |
 | Team2Big2Slim | TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
 | TeamFatCat | TeamSaint4 | TeamGG<br/>TeamJDED<br/>TeamMalee<br/>TeamTheFrank |
@@ -64,8 +64,8 @@ Result Collection
 
 A representative from each team will send the voting results to the TA (somehow). Results will be announced when the results from each systems are combined.
 
-| This team… | will be voted by these teams. |
-| ---------- | ----------------------------- |
+| This team… | will report voting results for... |
+| ---------- | ----------------------------- |----
 | Team2Big2Slim | TeamGG<br/>TeamManat<br/>TeamSaint4<br/>TeamTheFrank |
 | TeamFatCat | TeamGG<br/>TeamJDED<br/>TeamManat<br/>TeamTheFrank |
 | TeamGG | Team2Big2Slim<br/>TeamFatCat<br/>TeamJDED<br/>TeamMalee |
